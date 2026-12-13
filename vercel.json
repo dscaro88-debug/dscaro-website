@@ -1,4 +1,11 @@
 {
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
   "framework": "nextjs",
-  "buildCommand": "next build"
+  "outputDirectory": ".next",
+  "build": {
+    "env": {
+      "SHIELD_DEPLOY_TAG": "shield-v2-20261213"
+    }
+  }
 }
