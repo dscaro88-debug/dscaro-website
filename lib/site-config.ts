@@ -21,8 +21,8 @@ export const siteConfig = {
   imagePolicy:
     "Product pages should use supplier-authorized photography, self-shot visuals, or clearly marked AI-generated launch placeholders that must be replaced before marketplace upload when authorization is missing.",
   companyIntro:
-    "DS CARO is a specialized B2B supplier of adult incontinence skin care, serving nursing homes, assisted living facilities, incontinence care distributors, and home-care channels worldwide. We supply cleansing, barrier protection, and complete care kits, with private-label and OEM/ODM support.",
-  productLines: ["Cleansing", "Barrier Protection", "Complete Care Kits"],
+    "DS CARO is a specialized B2B supplier of adult incontinence skin care, serving nursing homes, assisted living facilities, incontinence care distributors, and home-care channels worldwide. We supply cleansing, barrier protection, moisturizing lotions, and complete care kits, with private-label and OEM/ODM support.",
+  productLines: ["Cleansing", "Barrier Protection", "Moisturizing", "Complete Care Kits"],
   buyerTypes: [
     "nursing homes",
     "assisted living facilities",

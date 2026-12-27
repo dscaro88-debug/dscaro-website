@@ -15,7 +15,7 @@ const LANGS: Locale[] = ["de", "es", "fr", "pt", "pl"]
 export const productTranslations: Record<string, Partial<Record<Locale, ProductLocalized>>> = {
   "no-rinse-cleansing-foam-200-cln-200": {
     de: {
-      name: "Rückstandsfreier Reinigungsschaum (200 ml)",
+      name: "Rückstandsfreier Reinigungsschaum (240 ml)",
       description:
         "Ein sanfter, pH-neutraler rückstandsfreier Reinigungsschaum für die tägliche Intim- und Körperpflege bei Inkontinenz. Ohne Duftstoffe und Alkohol, reinigt und pflegt in einem Schritt und verringert Reibung auf empfindlicher, gereifter Haut.",
       features: [
@@ -27,7 +27,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       ],
       specs: {
         Format: "Rückstandsfreier Reinigungsschaum",
-        Size: "Pumpenflasche 200 ml",
+        Size: "Pumpenflasche 240 ml",
         "Skin Type": "Empfindliche, fragile, gereifte Haut",
         "Use Scenario": "Intim- und Körperreinigung beim Wickeln bei Inkontinenz",
         "Certification Path": "Kosmetische / Hygiene-Positionierung",
@@ -39,7 +39,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       },
     },
     es: {
-      name: "Espuma de limpieza sin aclarado (200 ml)",
+      name: "Espuma de limpieza sin aclarado (240 ml)",
       description:
         "Una espuma de limpieza suave, con pH equilibrado y sin aclarado para el cuidado diario del área íntima y del cuerpo en rutinas de incontinencia. Sin fragancia ni alcohol, limpia e hidrata en un solo paso y reduce la fricción en la piel frágil y madura.",
       features: [
@@ -51,7 +51,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       ],
       specs: {
         Format: "Espuma limpiadora sin aclarado",
-        Size: "Botella bomba de 200 ml",
+        Size: "Botella bomba de 240 ml",
         "Skin Type": "Piel sensible, frágil y madura",
         "Use Scenario": "Limpieza íntima y corporal durante los cambios por incontinencia",
         "Certification Path": "Posicionamiento cosmético / de higiene",
@@ -63,7 +63,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       },
     },
     fr: {
-      name: "Mousse nettoyante sans rinçage (200 ml)",
+      name: "Mousse nettoyante sans rinçage (240 ml)",
       description:
         "Une mousse nettoyante douce, à pH équilibré et sans rinçage pour les soins intimes et corporels quotidiens en cas d'incontinence. Sans parfum ni alcool, nettoie et hydrate en une seule étape, réduisant les frottements sur la peau fragile et maturée.",
       features: [
@@ -75,7 +75,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       ],
       specs: {
         Format: "Mousse nettoyante sans rinçage",
-        Size: "Flacon pompe 200 ml",
+        Size: "Flacon pompe 240 ml",
         "Skin Type": "Peau sensible, fragile et maturée",
         "Use Scenario": "Nettoyage intime et corporel lors des changes en cas d'incontinence",
         "Certification Path": "Positionnement cosmétique / hygiène",
@@ -87,7 +87,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       },
     },
     pt: {
-      name: "Espuma de limpeza sem enxágue (200 ml)",
+      name: "Espuma de limpeza sem enxágue (240 ml)",
       description:
         "Uma espuma de limpeza suave, com pH equilibrado e sem enxágue para os cuidados diários íntimos e corporais em rotinas de incontinência. Sem fragrância e sem álcool, limpa e hidrata em uma única etapa, reduzindo o atrito na pele frágil e madura.",
       features: [
@@ -99,7 +99,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       ],
       specs: {
         Format: "Espuma de limpeza sem enxágue",
-        Size: "Frasco bomba de 200 ml",
+        Size: "Frasco bomba de 240 ml",
         "Skin Type": "Pele sensível, frágil e madura",
         "Use Scenario": "Limpeza íntima e corporal durante trocas por incontinência",
         "Certification Path": "Posicionamento cosmético / de higiene",
@@ -111,7 +111,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       },
     },
     pl: {
-      name: "Piana do mycia bez spłukiwania (200 ml)",
+      name: "Piana do mycia bez spłukiwania (240 ml)",
       description:
         "Łagodna, o zrównoważonym pH piana do mycia bez spłukiwania do codziennej pielęgnacji okolic intymnych i ciała w rutynie inkontynencji. Bez zapachu i alkoholu, czyści i nawilża w jednym kroku, zmniejszając tarcie na delikatnej, dojrzałej skórze.",
       features: [
@@ -123,7 +123,7 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       ],
       specs: {
         Format: "Piana do mycia bez spłukiwania",
-        Size: "Butelka pompka 200 ml",
+        Size: "Butelka pompka 240 ml",
         "Skin Type": "Skóra wrażliwa, delikatna i dojrzała",
         "Use Scenario": "Mycie okolic intymnych i ciała podczas zmian przy inkontynencji",
         "Certification Path": "Pozycjonowanie kosmetyczne / higieniczne",
@@ -807,6 +807,128 @@ export const productTranslations: Record<string, Partial<Record<Locale, ProductL
       },
     },
   },
+  "moisturizing-lotion-lot-100": {
+    de: {
+      name: "Feuchtigkeitsspendende Lotion (100 ml)",
+      description:
+        "Eine duftstofffreie, alkoholfreie Feuchtigkeitslotion für trockene, empfindliche Haut bei der Inkontinenzpflege. Spendet nach häufigem Reinigen Feuchtigkeit und ergänzt als Pflegeschritt unsere Barriereschutzcreme und den Reinigungsschaum.",
+      features: [
+        "Duftstofffrei, alkoholfrei, pH-neutral für empfindliche Haut",
+        "Spendet nach häufigem Reinigen Feuchtigkeit",
+        "Leichtere Textur als eine Barriereschutzcreme — zur täglichen Anwendung, nicht fettend",
+        "Vervollständigt die Routine Reinigen–Schützen–Pflegen",
+        "OEM-Etikett, Sprachetikett und private Verpackung erhältlich",
+      ],
+      specs: {
+        Format: "Feuchtigkeitsspendende Lotion",
+        Size: "Tube 100 ml",
+        "Skin Type": "Trockene, sensible, fragile, gereifte Haut",
+        "Use Scenario": "Tägliche Feuchtigkeitspflege nach dem Reinigen bei Inkontinenz",
+        "Certification Path": "Kosmetische / Pflege-Positionierung",
+        Material: "Panthenol (B5) + Glycerin + Hafer / Ceramid + Vitamin E; duftfrei, alkoholfrei, pH-neutral",
+        "Target Buyers":
+          "Beschaffung von Pflegeheimen, Lieferketten für betreutes Wohnen, Inkontinenz-Pflege-Distributoren, Kanäle für häusliche Pflege",
+        "Market Position":
+          "Tägliche Feuchtigkeitsversorgung für häufig gereinigte Haut — leichter als eine Barriereschutzcreme",
+      },
+    },
+    es: {
+      name: "Loción hidratante (100 ml)",
+      description:
+        "Una loción hidratante sin fragancia ni alcohol para la piel seca y frágil en rutinas de incontinencia. Repone la hidratación tras la limpieza frecuente y completa el paso de hidratar junto con nuestra crema barrera y espuma limpiadora.",
+      features: [
+        "Sin fragancia, sin alcohol, pH equilibrado para piel sensible",
+        "Repone la hidratación tras la limpieza frecuente",
+        "Textura más ligera que una crema barrera — uso diario, no grasosa",
+        "Completa la rutina limpiar–proteger–hidratar",
+        "Etiqueta OEM, etiqueta de idioma y caja privada disponibles",
+      ],
+      specs: {
+        Format: "Loción hidratante",
+        Size: "Tubo de 100 ml",
+        "Skin Type": "Piel seca, sensible, frágil y madura",
+        "Use Scenario": "Hidratación diaria tras la limpieza en el cuidado de la incontinencia",
+        "Certification Path": "Posicionamiento cosmético / de cuidado",
+        Material: "Pantenol (B5) + glicerina + avena / ceramida + vitamina E; sin fragancia, sin alcohol, pH equilibrado",
+        "Target Buyers":
+          "Compras de residencias, cadenas de vida asistida, distribuidores de cuidado de incontinencia, canales de cuidado en el hogar",
+        "Market Position":
+          "Hidratación diaria para piel sometida a limpieza frecuente — más ligera que una crema barrera",
+      },
+    },
+    fr: {
+      name: "Lotion hydratante (100 ml)",
+      description:
+        "Une lotion hydratante sans parfum ni alcool pour la peau sèche et fragile dans les soins d'incontinence. Redonne de l'hydratation après les nettoyages fréquents et complète l'étape d'hydratation avec notre crème barrière et notre mousse nettoyante.",
+      features: [
+        "Sans parfum, sans alcool, pH équilibré pour peau sensible",
+        "Redonne de l'hydratation après les nettoyages fréquents",
+        "Texture plus légère qu'une crème barrière — usage quotidien, non grasse",
+        "Complète la routine nettoyer–protéger–hydrater",
+        "Étiquette OEM, étiquette multilingue et carton privé disponibles",
+      ],
+      specs: {
+        Format: "Lotion hydratante",
+        Size: "Tube 100 ml",
+        "Skin Type": "Peau sèche, sensible, fragile et maturée",
+        "Use Scenario": "Hydratation quotidienne après le nettoyage dans les soins d'incontinence",
+        "Certification Path": "Positionnement cosmétique / soin",
+        Material: "Panthénol (B5) + glycérine + avoine / céramide + vitamine E ; sans parfum, sans alcool, pH équilibré",
+        "Target Buyers":
+          "Achats de maisons de retraite, chaînes de logement accompagné, distributeurs de soins d'incontinence, canaux de soins à domicile",
+        "Market Position":
+          "Hydratation quotidienne pour peau souvent nettoyée — plus légère qu'une crème barrière",
+      },
+    },
+    pt: {
+      name: "Loção hidratante (100 ml)",
+      description:
+        "Uma loção hidratante sem fragrância e sem álcool para a pele seca e frágil em rotinas de incontinência. Repõe a hidratação após limpezas frequentes e completa a etapa de hidratar junto com nosso creme barreira e espuma de limpeza.",
+      features: [
+        "Sem fragrância, sem álcool, pH equilibrado para pele sensível",
+        "Repõe a hidratação após limpezas frequentes",
+        "Textura mais leve que um creme barreira — uso diário, não oleosa",
+        "Completa a rotina limpar–proteger–hidratar",
+        "Etiqueta OEM, etiqueta de idioma e caixa privada disponíveis",
+      ],
+      specs: {
+        Format: "Loção hidratante",
+        Size: "Tubo de 100 ml",
+        "Skin Type": "Pele seca, sensível, frágil e madura",
+        "Use Scenario": "Hidratação diária após a limpeza nos cuidados de incontinência",
+        "Certification Path": "Posicionamento cosmético / de cuidados",
+        Material: "Pantenol (B5) + glicerina + aveia / ceramida + vitamina E; sem fragrância, sem álcool, pH equilibrado",
+        "Target Buyers":
+          "Compras de residências, cadeias de vida assistida, distribuidores de cuidado de incontinência, canais de cuidados domiciliares",
+        "Market Position":
+          "Hidratação diária para pele submetida a limpezas frequentes — mais leve que um creme barreira",
+      },
+    },
+    pl: {
+      name: "Balsam nawilżający (100 ml)",
+      description:
+        "Bezzapachowy, bezalkoholowy balsam nawilżający do suchej i delikatnej skóry w pielęgnacji inkontynencji. Uzupełnia wilgoć po częstym myciu i dopełnia krok nawilżania razem z kremem barierowym i pianką myjącą.",
+      features: [
+        "Bez zapachu, bez alkoholu, zrównoważone pH dla skóry wrażliwej",
+        "Uzupełnia wilgoć po częstym myciu",
+        "Lżejsza konsystencja niż krem barierowy — do codziennego stosowania, nie tłusta",
+        "Dopełnia rutynę czyścić–chronić–nawilżać",
+        "Etykieta OEM, etykieta językowa i prywatne opakowanie dostępne",
+      ],
+      specs: {
+        Format: "Balsam nawilżający",
+        Size: "Tuba 100 ml",
+        "Skin Type": "Skóra sucha, wrażliwa, delikatna i dojrzała",
+        "Use Scenario": "Codzienne nawilżanie po myciu w pielęgnacji inkontynencji",
+        "Certification Path": "Pozycjonowanie kosmetyczne / pielęgnacyjne",
+        Material: "Pantenol (B5) + gliceryna + owies / ceramidy + witamina E; bez zapachu, bez alkoholu, zrównoważone pH",
+        "Target Buyers":
+          "Zakupy domów opieki, łańcuchy mieszkań z opieką, dystrybutorzy pielęgnacji inkontynencji, kanały opieki domowej",
+        "Market Position":
+          "Codzienne nawilżanie skóry narażonej na częste mycie — lżejszy niż krem barierowy",
+      },
+    },
+  },
 }
 
 export const categoryTranslations: Record<string, Partial<Record<Locale, { name: string; description: string }>>> = {
@@ -889,6 +1011,33 @@ export const categoryTranslations: Record<string, Partial<Record<Locale, { name:
       name: "Kompletne zestawy pielęgnacyjne",
       description:
         "Zestawy czyścić–chronić–nawilżać dla domów opieki, mieszkań z opieką i opieki domowej — zestawy próbne i paczki instytucjonalne.",
+    },
+  },
+  "moisturizing": {
+    de: {
+      name: "Feuchtigkeitspflege",
+      description:
+        "Duftstofffreie, alkoholfreie Feuchtigkeitslotionen für trockene, empfindliche Haut bei Inkontinenz — der Pflegeschritt der Routine.",
+    },
+    es: {
+      name: "Hidratación",
+      description:
+        "Lociones hidratantes sin fragancia ni alcohol para la piel seca y frágil en el cuidado de la incontinencia — el paso de hidratar de la rutina.",
+    },
+    fr: {
+      name: "Hydratation",
+      description:
+        "Lotions hydratantes sans parfum ni alcool pour la peau sèche et fragile dans les soins d'incontinence — l'étape d'hydratation de la routine.",
+    },
+    pt: {
+      name: "Hidratação",
+      description:
+        "Loções hidratantes sem fragrância e sem álcool para a pele seca e frágil nos cuidados de incontinência — a etapa de hidratar da rotina.",
+    },
+    pl: {
+      name: "Nawilżanie",
+      description:
+        "Bezzapachowe, bezalkoholowe balsamy nawilżające do suchej i delikatnej skóry w pielęgnacji inkontynencji — krok nawilżania w rutynie.",
     },
   },
 }
@@ -1409,7 +1558,7 @@ export const productPageTranslations: Record<Locale, ProductPageStrings> = {
   es: {
     catalogTitle: "Líneas de productos de cuidado de la piel por incontinencia en adultos",
     catalogSubtitle:
-      "Cuidado integral de la piel por incontinencia en adultos en tres líneas centrales de productos. Hecho para residencias, vida asistida y distribuidores de cuidado de incontinencia.",
+      "Cuidado integral de la piel por incontinencia en adultos en cuatro líneas centrales de productos. Hecho para residencias, vida asistida y distribuidores de cuidado de incontinencia.",
     productCategories: "Categorías de productos",
     productsLabel: "Productos",
     intentTitle: "Compra según intención de compra",
@@ -1489,7 +1638,7 @@ export const productPageTranslations: Record<Locale, ProductPageStrings> = {
   fr: {
     catalogTitle: "Gammes de soin de la peau pour incontinence adulte",
     catalogSubtitle:
-      "Soin complet de la peau pour incontinence adulte sur trois gammes centrales. Conçu pour les maisons de retraite, le logement accompagné et les distributeurs de soins d'incontinence.",
+      "Soin complet de la peau pour incontinence adulte sur quatre gammes centrales. Conçu pour les maisons de retraite, le logement accompagné et les distributeurs de soins d'incontinence.",
     productCategories: "Catégories de produits",
     productsLabel: "Produits",
     intentTitle: "Acheter selon l'intention d'achat",
@@ -1569,7 +1718,7 @@ export const productPageTranslations: Record<Locale, ProductPageStrings> = {
   pt: {
     catalogTitle: "Linhas de produtos de cuidado da pele para incontinência adulta",
     catalogSubtitle:
-      "Cuidado completo da pele para incontinência adulta em três linhas centrais de produtos. Feito para residências, vida assistida e distribuidores de cuidado de incontinência.",
+      "Cuidado completo da pele para incontinência adulta em quatro linhas centrais de produtos. Feito para residências, vida assistida e distribuidores de cuidado de incontinência.",
     productCategories: "Categorias de produtos",
     productsLabel: "Produtos",
     intentTitle: "Compre por intenção de compra",

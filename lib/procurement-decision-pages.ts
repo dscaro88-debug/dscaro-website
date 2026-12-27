@@ -21,7 +21,7 @@ export const procurementDecisionPages: Record<string, ProcurementDecisionPage> =
     description:
       "DS CARO is built for B2B Adult Incontinence Skin Care: product selection, MOQ clarity, OEM packaging, and SKU-level documentation support for nursing homes, distributors, assisted living buyers, and online sellers.",
     reassurance: [
-      "Focused product scope: Cleansing, Barrier Protection, and Complete Care Kits.",
+      "Focused product scope: Cleansing, Barrier Protection, Moisturizing, and Complete Care Kits.",
       "B2B-first RFQ flow with MOQ, bulk pricing tiers, lead time, and packaging options.",
       "OEM/private label support for distributors and care-supply brands.",
       "SKU-level document status review before buyers commit to large orders.",

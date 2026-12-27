@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     default: 'DS CARO — Adult Incontinence Skin Care for Care Facilities | B2B OEM/ODM',
     template: '%s | DS CARO'
   },
-  description: 'DS CARO supplies B2B adult incontinence skin care for nursing homes, assisted living, incontinence care distributors, and home-care channels: no-rinse cleansing, barrier protection, and complete care kits with OEM/ODM support.',
+  description: 'DS CARO supplies B2B adult incontinence skin care for nursing homes, assisted living, incontinence care distributors, and home-care channels: no-rinse cleansing, barrier protection, moisturizing lotions, and complete care kits with OEM/ODM support.',
   keywords: [
     'adult incontinence skin care',
     'incontinence barrier cream',

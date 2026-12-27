@@ -24,6 +24,12 @@ const categoryStyles: Record<string, { bg: string; accent: string; glow: string;
     glow: "rgba(211, 166, 255, 0.22)",
     label: "Cleanse · protect · moisturize kits",
   },
+  "Moisturizing": {
+    bg: "linear-gradient(135deg, #1f4a3d 0%, #3f8770 100%)",
+    accent: "#8fe3c4",
+    glow: "rgba(143, 227, 196, 0.22)",
+    label: "Daily moisturizing lotion for dry, fragile skin",
+  },
 }
 
 function splitTitle(name: string) {

@@ -29,7 +29,7 @@ export const procurementKits: ProcurementKit[] = [
     products: [
       {
         sku: "DS-CLN-200",
-        name: "No-Rinse Cleansing Foam (200ml)",
+        name: "No-Rinse Cleansing Foam (240ml)",
         href: "/products/no-rinse-cleansing-foam-200-cln-200",
         note: "No-rinse, pH-balanced daily cleansing",
       },
@@ -103,7 +103,7 @@ export const procurementKits: ProcurementKit[] = [
     products: [
       {
         sku: "DS-CLN-200",
-        name: "No-Rinse Cleansing Foam (200ml)",
+        name: "No-Rinse Cleansing Foam (240ml)",
         href: "/products/no-rinse-cleansing-foam-200-cln-200",
         note: "No-rinse, pH-balanced daily cleansing",
       },

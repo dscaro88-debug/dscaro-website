@@ -1,4 +1,4 @@
-// DS CARO Product Catalog — v3 Adult Incontinence Skin Care (2026-09-12) | 7 SKUs, 3 categories
+// DS CARO Product Catalog — v3 Adult Incontinence Skin Care (2026-09-12) | 8 SKUs, 4 categories
 import { siteConfig } from "@/lib/site-config"
 
 export interface PriceTier {
@@ -49,7 +49,7 @@ type ProductSeed = Omit<Product, "currency" | "images" | "specs" | "launchBatch"
   customImages?: string[]
 }
 
-export const buildProductVisualPath = (slug: string) => `/product-visuals/${slug}.png`
+export const buildProductVisualPath = (slug: string) => `/product-visuals/${slug}`
 
 export const isLaunchPhotoReady = (_slug: string) => false
 
@@ -98,6 +98,14 @@ const categoryDefinitions: Omit<ProductCategory, "productCount">[] = [
     icon: "📦",
     image: buildProductVisualPath("incontinence-skin-care-kit-kit-001"),
   },
+  {
+    name: "Moisturizing",
+    slug: "moisturizing",
+    description:
+      "Fragrance-free, alcohol-free daily moisturizing lotions for dry, fragile skin in incontinence care — the moisturize step of the routine.",
+    icon: "💧",
+    image: buildProductVisualPath("moisturizing-lotion-lot-100"),
+  },
 ]
 
 const defaultCertifications =
@@ -113,6 +121,7 @@ export const firstBatchProductIds = [
   "DS-SPR-030",
   "DS-SPR-100",
   "DS-KIT-001",
+  "DS-LOT-100",
 ] as const
 
 const makeProduct = (seed: ProductSeed): Product => {
@@ -166,7 +175,7 @@ const makeProduct = (seed: ProductSeed): Product => {
 const productSeeds: ProductSeed[] = [
   {
     id: "DS-CLN-200",
-    name: "No-Rinse Cleansing Foam (200ml)",
+    name: "No-Rinse Cleansing Foam (240ml)",
     category: "Cleansing",
     subcategory: "No-Rinse Cleansers",
     description:
@@ -196,7 +205,7 @@ const productSeeds: ProductSeed[] = [
     ],
     specs: {
       Format: "No-rinse cleanser foam",
-      Size: "200 ml pump bottle",
+      Size: "240 ml pump bottle",
       "Skin Type": "Sensitive, fragile, aged skin",
       "Use Scenario": "Perineal and body cleansing during incontinence changes",
       "Certification Path": "Cosmetic / hygiene positioning",
@@ -424,6 +433,44 @@ const productSeeds: ProductSeed[] = [
       Contents: "Cleansing foam + barrier cream + skin protectant spray",
       "Use Scenario": "Facility trial, distributor sampling, home-care complete solution",
       "Certification Path": "Follows the individual SKUs",
+    },
+  },
+  {
+    id: "DS-LOT-100",
+    name: "Moisturizing Lotion (100ml)",
+    category: "Moisturizing",
+    subcategory: "Moisturizing Lotions",
+    description:
+      "A fragrance-free, alcohol-free daily moisturizing lotion for dry, fragile skin in incontinence routines. Replenishes moisture after frequent cleansing — the moisturize step that complements our barrier cream and no-rinse cleanser.",
+    moq: 1000,
+    price: 0.47,
+    currency: "USD",
+    priceLabel: "USD 0.47 – 0.65 / tube",
+    priceNote:
+      "FOB reference tiered pricing by order volume. Payment: T/T, L/C, PayPal for samples. Sample lead time 7 days, bulk 20-35 days after approval.",
+    priceTiers: [
+      { quantity: "1000 pcs (MOQ)", unitPrice: "USD 0.65", markup: "FOB reference" },
+      { quantity: "5000+ pcs", unitPrice: "USD 0.58", markup: "Volume discount" },
+      { quantity: "10000+ pcs", unitPrice: "USD 0.52", markup: "Volume discount" },
+      { quantity: "20000+ pcs", unitPrice: "USD 0.47", markup: "Best price" },
+    ],
+    slug: "moisturizing-lotion-lot-100",
+    material: "Panthenol (B5) + glycerin + oat / ceramide + vitamin E; fragrance-free, alcohol-free, pH-balanced",
+    targetBuyers: "Nursing home procurement, assisted living supply chains, incontinence care distributors, home-care channels",
+    marketPosition: "Daily hydration step for skin exposed to frequent cleansing — lighter than a barrier cream",
+    features: [
+      "Fragrance-free, alcohol-free, pH-balanced for sensitive skin",
+      "Replenishes moisture after frequent cleansing",
+      "Lighter texture than a barrier cream — daily use, non-greasy",
+      "Completes the cleanse–protect–moisturize routine",
+      "OEM label, language label and private carton available",
+    ],
+    specs: {
+      Format: "Moisturizing lotion",
+      Size: "100 ml tube",
+      "Skin Type": "Dry, sensitive, fragile, aged skin",
+      "Use Scenario": "Daily moisturizing after cleansing in incontinence care",
+      "Certification Path": "Cosmetic / daily skin care positioning",
     },
   },
 ]

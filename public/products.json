@@ -20,7 +20,7 @@
   "products": [
     {
       "id": "DS-CLN-200",
-      "name": "No-Rinse Cleansing Foam (200ml)",
+      "name": "No-Rinse Cleansing Foam (240ml)",
       "category": "Cleansing",
       "url": "https://www.dscaro.com/products/no-rinse-cleansing-foam-200-cln-200",
       "priceDisplay": "FOB USD 0.45–1.10 / bottle",
@@ -100,6 +100,18 @@
       "moq": "50 units",
       "leadTime": "20-35 days",
       "availability": "made_to_order"
+    },
+    {
+      "id": "DS-LOT-100",
+      "name": "Moisturizing Lotion (100ml)",
+      "category": "Moisturizing",
+      "url": "https://www.dscaro.com/products/moisturizing-lotion-lot-100",
+      "priceDisplay": "FOB USD 0.47-0.65 / tube",
+      "currency": "USD",
+      "moq": "1000 units",
+      "leadTime": "20-35 days after sample approval",
+      "availability": "made_to_order",
+      "ingredients": "Panthenol (B5), glycerin, oat / ceramide, vitamin E; fragrance-free, alcohol-free, pH-balanced"
     }
   ]
 }

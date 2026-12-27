@@ -23,7 +23,7 @@ export const buyerIntentPages: BuyerIntentPage[] = [
     title: "Nursing Home Incontinence Skin Care Supplies for Bulk Procurement",
     eyebrow: "For Nursing Home Buyers",
     description:
-      "Cleansing, barrier protection, and complete care kits for high-volume nursing home incontinence care routines.",
+      "Cleansing, barrier protection, moisturizing lotions, and complete care kits for high-volume nursing home incontinence care routines.",
     metaTitle: "Nursing Home Incontinence Skin Care Supplies | DS CARO",
     metaDescription:
       "B2B nursing home incontinence skin care: no-rinse cleansing foam, barrier cream, skin protectant spray, OEM support, MOQ planning, and RFQ workflow.",
@@ -77,7 +77,7 @@ export const buyerIntentPages: BuyerIntentPage[] = [
       "Care instruction inserts and barcode support for distributor channels.",
     ],
     recommendedLinks: [
-      { label: "No-Rinse Cleansing Foam (200ml)", href: "/products/no-rinse-cleansing-foam-200-cln-200", note: "Resident-facing size" },
+      { label: "No-Rinse Cleansing Foam (240ml)", href: "/products/no-rinse-cleansing-foam-200-cln-200", note: "Resident-facing size" },
       { label: "Adult Barrier Cream — Intensive Repair", href: "/products/adult-barrier-cream-intensive-repair-crm-101", note: "Compromised skin" },
       { label: "No-Sting Skin Protectant Spray (30ml)", href: "/products/no-sting-skin-protectant-spray-30-spr-030", note: "Portable trial" },
     ],
@@ -122,7 +122,7 @@ export const buyerIntentPages: BuyerIntentPage[] = [
       "pH-balanced, fragrance-free no-rinse cleansing foam and wipes for gentle daily incontinence care in elderly care environments.",
     metaTitle: "No-Rinse Cleansing Foam for Care Facilities | DS CARO",
     metaDescription:
-      "B2B no-rinse cleansing foam for care facilities: 200ml and 500ml sizes, fragrance-free, alcohol-free, OEM support, and bulk quotation.",
+      "B2B no-rinse cleansing foam for care facilities: 240ml and 500ml sizes, fragrance-free, alcohol-free, OEM support, and bulk quotation.",
     primaryCategoryHref: "/products/cleansing",
     primaryCategoryLabel: "Browse Cleansing",
     useCases: [
@@ -131,7 +131,7 @@ export const buyerIntentPages: BuyerIntentPage[] = [
       "Facilities standardizing a no-rinse routine to save caregiver time.",
     ],
     bulkLogic: [
-      "Quote 200ml and 500ml sizes together.",
+      "Quote 240ml and 500ml sizes together.",
       "Review pack size, carton plan, and per-use unit cost by volume.",
       "Plan MOQ by facility trial order or distributor replenishment schedule.",
     ],
@@ -141,7 +141,7 @@ export const buyerIntentPages: BuyerIntentPage[] = [
       "SKU-level image and spec sheet preparation for buyer review.",
     ],
     recommendedLinks: [
-      { label: "No-Rinse Cleansing Foam (200ml)", href: "/products/no-rinse-cleansing-foam-200-cln-200", note: "Resident-facing size" },
+      { label: "No-Rinse Cleansing Foam (240ml)", href: "/products/no-rinse-cleansing-foam-200-cln-200", note: "Resident-facing size" },
       { label: "No-Rinse Cleansing Foam (500ml)", href: "/products/no-rinse-cleansing-foam-500-cln-500", note: "Institutional size" },
       { label: "Incontinence Skin Care Kit", href: "/products/incontinence-skin-care-kit-kit-001", note: "Request bundle pricing" },
     ],

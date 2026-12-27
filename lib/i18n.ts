@@ -43,7 +43,7 @@ export const translations = {
     hero: {
       badge: 'Incontinence Skin Care Partner',
       title: 'Your B2B Partner for Adult Incontinence Skin Care',
-      subtitle: 'B2B OEM/ODM support for no-rinse cleansing, barrier protection, and complete incontinence skin care kits for care facilities and distributors.',
+      subtitle: 'B2B OEM/ODM support for no-rinse cleansing, barrier protection, moisturizing lotions, and complete incontinence skin care kits for care facilities and distributors.',
       cta1: 'Apply for Trade Account',
       cta2: 'View Product Catalog',
       cta3: 'Download Catalog',
@@ -109,7 +109,7 @@ export const translations = {
       button2: 'Request Product Catalog',
     },
     footer: {
-      description: 'DS CARO is a focused B2B supplier of adult incontinence skin care — no-rinse cleansing, barrier protection, and complete care kits. OEM/ODM for distributors worldwide.',
+      description: 'DS CARO is a focused B2B supplier of adult incontinence skin care — no-rinse cleansing, barrier protection, moisturizing lotions, and complete care kits. OEM/ODM for distributors worldwide.',
       quickLinks: 'Quick Links',
       products: 'Products',
       support: 'Support',
@@ -365,7 +365,7 @@ export const translations = {
     hero: {
       badge: 'Partner für Inkontinenz-Hautpflege',
       title: 'Ihr B2B-Partner für Erwachsenen-Inkontinenz-Hautpflege',
-      subtitle: 'B2B-OEM/ODM-Unterstützung für rinsfreie Reinigung, Barriereschutz und komplette Inkontinenz-Hautpflege-Sets für Pflegeeinrichtungen und Händler.',
+      subtitle: 'B2B-OEM/ODM-Unterstützung für rinsfreie Reinigung, Barriereschutz, Feuchtigkeitslotionen und komplette Inkontinenz-Hautpflege-Sets für Pflegeeinrichtungen und Händler.',
       cta1: 'Händlerkonto beantragen',
       cta2: 'Produktkatalog ansehen',
       cta3: 'Katalog herunterladen',
@@ -431,7 +431,7 @@ export const translations = {
       button2: 'Produktkatalog anfordern',
     },
     footer: {
-      description: 'DS CARO ist ein fokussierter B2B-Lieferant für Erwachsenen-Inkontinenz-Hautpflege – rinsfreie Reinigung, Barriereschutz und komplette Pflegesets. OEM/ODM für Händler weltweit.',
+      description: 'DS CARO ist ein fokussierter B2B-Lieferant für Erwachsenen-Inkontinenz-Hautpflege – rinsfreie Reinigung, Barriereschutz, Feuchtigkeitslotionen und komplette Pflegesets. OEM/ODM für Händler weltweit.',
       quickLinks: 'Schnelllinks',
       products: 'Produkte',
       support: 'Support',
@@ -1242,17 +1242,17 @@ const enHome = {
   heroTitleLead: 'Adult Incontinence',
   heroTitleAccent: 'Skin Care',
   heroSubtitle:
-    'DS CARO supplies nursing homes, assisted living communities, and incontinence care distributors with no-rinse cleansing, barrier protection, and complete skin care kits. OEM/ODM with flexible MOQ and private-label support.',
+    'DS CARO supplies nursing homes, assisted living communities, and incontinence care distributors with no-rinse cleansing, barrier protection, moisturizing lotions, and complete skin care kits. OEM/ODM with flexible MOQ and private-label support.',
   heroCta1: 'Get Bulk Quote',
   heroCta2: 'View Product Lines',
   heroTrust: [
-    'Cleansing, Barrier Protection, Complete Care Kits',
+    'Cleansing, Barrier Protection, Moisturizing, Complete Care Kits',
     'OEM/ODM Private Label Support',
     'Clear MOQ and SKU-Level Quotes',
     'Sampling and Bulk Supply Support',
   ],
   features: [
-    { title: 'Launch SKUs', desc: '7 launch SKUs across 3 product lines' },
+    { title: 'Launch SKUs', desc: '8 launch SKUs across 4 product lines' },
     { title: 'Reply Target', desc: 'Within 1 business day' },
     { title: 'Document Review', desc: 'Documents and labels aligned by SKU and market' },
     { title: 'Buyer Paths', desc: 'Contact, RFQ, and trade account' },
@@ -1260,10 +1260,10 @@ const enHome = {
   trustEyebrow: 'What Buyers Can Verify Now',
   trustTitle: 'Built for Incontinence Care Buyers',
   trustDesc:
-    'Review launch SKUs across cleansing, barrier protection, and complete care kits — compare MOQ and FOB ranges before sampling or bulk orders.',
+    'Review launch SKUs across cleansing, barrier protection, moisturizing lotions, and complete care kits — compare MOQ and FOB ranges before sampling or bulk orders.',
   trustStats: [
-    { value: '9', label: 'P1 Launch SKUs' },
-    { value: '3', label: 'Core Categories' },
+    { value: '8', label: 'P1 Launch SKUs' },
+    { value: '4', label: 'Core Categories' },
     { value: '3', label: 'Inquiry Paths' },
     { value: '24h', label: 'Target Reply' },
   ],
@@ -1289,7 +1289,7 @@ const enHome = {
   procurementDesc:
     'DS CARO helps buyers move from product discovery to quotation, sample confirmation and repeat supply without a slow back-and-forth process.',
   procurementSteps: [
-    { title: '1. Select Product Range', desc: 'Choose from cleansing, barrier protection, and complete care kit product lines.' },
+    { title: '1. Select Product Range', desc: 'Choose from cleansing, barrier protection, moisturizing, and complete care kit product lines.' },
     { title: '2. Confirm Specs & MOQ', desc: 'We confirm target market, quantity, packaging, compliance needs and expected delivery window.' },
     { title: '3. Sample & OEM Setup', desc: 'Request samples, private-label packaging, logo placement and product data for your sales team.' },
     { title: '4. Production & Shipping', desc: 'Production, quality inspection, export documentation and shipment support for your market.' },
@@ -1374,12 +1374,12 @@ export const homeTranslations = {
     heroTitleLead: '大人用失禁',
     heroTitleAccent: '皮膚ケア',
     heroSubtitle:
-      'DS CAROは、介護施設、介助付き生活コミュニティ、失禁ケアディストリビューターに、すすぎ不要クレンジング、バリア保護、完結ケアキットを提供します。柔軟なMOQとプライベートラベル対応のOEM/ODM。',
+      'DS CAROは、介護施設、介助付き生活コミュニティ、失禁ケアディストリビューターに、すすぎ不要クレンジング、バリア保護、保湿ローション、完結ケアキットを提供します。柔軟なMOQとプライベートラベル対応のOEM/ODM。',
     heroCta1: 'まとめ見積を取得',
     heroCta2: '製品ラインを見る',
-    heroTrust: ['クレンジング・バリア保護・完結ケアキット', 'OEM/ODMプライベートラベル対応', '明確なMOQとSKU単位見積', 'サンプルとまとめ供給対応'],
+    heroTrust: ['クレンジング・バリア保護・保湿・完結ケアキット', 'OEM/ODMプライベートラベル対応', '明確なMOQとSKU単位見積', 'サンプルとまとめ供給対応'],
     features: [
-      { title: 'ローンチSKU', desc: '3ラインの7ローンチSKU' },
+      { title: 'ローンチSKU', desc: '4ラインの8ローンチSKU' },
       { title: '返信目標', desc: '1営業日以内' },
       { title: '書類レビュー', desc: 'SKU・市場ごとに書類とラベルを統一' },
       { title: '購入経路', desc: 'お問い合わせ・RFQ・取引口座' },
@@ -1387,10 +1387,10 @@ export const homeTranslations = {
     trustEyebrow: '今すぐ確認できること',
     trustTitle: '失禁ケアバイヤー向けに構築',
     trustDesc:
-      'クレンジング、バリア保護、完結ケアキットのローンチSKUを確認し、サンプルやまとめ発注前にMOQとFOB帯を比較。',
+      'クレンジング、バリア保護、保湿、完結ケアキットのローンチSKUを確認し、サンプルやまとめ発注前にMOQとFOB帯を比較。',
     trustStats: [
-      { value: '9', label: 'P1ローンチSKU' },
-      { value: '3', label: '中核カテゴリ' },
+      { value: '8', label: 'P1ローンチSKU' },
+      { value: '4', label: '中核カテゴリ' },
       { value: '3', label: 'お問い合わせ経路' },
       { value: '24h', label: '返信目標' },
     ],
@@ -1458,12 +1458,12 @@ export const homeTranslations = {
     heroTitleLead: 'Erwachsenen-Inkontinenz',
     heroTitleAccent: 'Hautpflege',
     heroSubtitle:
-      'DS CARO beliefert Pflegeheime, betreute Wohngemeinschaften und Inkontinenz-Händler mit rinsfreier Reinigung, Barriereschutz und kompletten Hautpflege-Sets. OEM/ODM mit flexiblen Mindestmengen und Privatlabel-Support.',
+      'DS CARO beliefert Pflegeheime, betreute Wohngemeinschaften und Inkontinenz-Händler mit rinsfreier Reinigung, Barriereschutz, Feuchtigkeitslotionen und kompletten Hautpflege-Sets. OEM/ODM mit flexiblen Mindestmengen und Privatlabel-Support.',
     heroCta1: 'Großhandelsangebot',
     heroCta2: 'Produktlinien ansehen',
-    heroTrust: ['Reinigung, Barriereschutz, komplette Pflegesets', 'OEM/ODM-Privatlabel-Support', 'Klare MOQ und SKU-basierte Angebote', 'Muster- und Großversorgung'],
+    heroTrust: ['Reinigung, Barriereschutz, Feuchtigkeitspflege, komplette Pflegesets', 'OEM/ODM-Privatlabel-Support', 'Klare MOQ und SKU-basierte Angebote', 'Muster- und Großversorgung'],
     features: [
-      { title: 'Launch-SKUs', desc: '7 Launch-SKUs in 3 Produktlinien' },
+      { title: 'Launch-SKUs', desc: '8 Launch-SKUs in 4 Produktlinien' },
       { title: 'Antwortziel', desc: 'Innerhalb von 1 Werktag' },
       { title: 'Dokumentenprüfung', desc: 'Dokumente und Labels nach SKU und Markt abgestimmt' },
       { title: 'Käuferpfade', desc: 'Kontakt, RFQ und Händlerkonto' },
@@ -1471,10 +1471,10 @@ export const homeTranslations = {
     trustEyebrow: 'Was Käufer jetzt prüfen können',
     trustTitle: 'Für Inkontinenz-Hautpflege-Käufer gebaut',
     trustDesc:
-      'Prüfen Sie Launch-SKUs für Reinigung, Barriereschutz und komplette Pflegesets – vergleichen Sie MOQ und FOB-Spannen vor Muster- oder Großbestellungen.',
+      'Prüfen Sie Launch-SKUs für Reinigung, Barriereschutz, Feuchtigkeitspflege und komplette Pflegesets – vergleichen Sie MOQ und FOB-Spannen vor Muster- oder Großbestellungen.',
     trustStats: [
-      { value: '9', label: 'P1 Launch-SKUs' },
-      { value: '3', label: 'Kernkategorien' },
+      { value: '8', label: 'P1 Launch-SKUs' },
+      { value: '4', label: 'Kernkategorien' },
       { value: '3', label: 'Anfragewege' },
       { value: '24h', label: 'Antwortziel' },
     ],
@@ -1500,7 +1500,7 @@ export const homeTranslations = {
     procurementDesc:
       'DS CARO hilft Käufern von der Produktentdeckung über Angebot und Musterfreigabe bis zur Wiederbeschaffung – ohne zähes Hin und Her.',
     procurementSteps: [
-      { title: '1. Produktlinie wählen', desc: 'Wählen Sie aus Reinigung, Barriereschutz und kompletten Pflegeset-Linien.' },
+      { title: '1. Produktlinie wählen', desc: 'Wählen Sie aus Reinigung, Barriereschutz, Feuchtigkeitspflege und kompletten Pflegeset-Linien.' },
       { title: '2. Specs & MOQ bestätigen', desc: 'Wir klären Zielmarkt, Menge, Verpackung, Compliance und Lieferfenster.' },
       { title: '3. Muster & OEM-Setup', desc: 'Muster, Privatlabel-Verpackung, Logo-Platzierung und Produktdaten für Ihr Team anfragen.' },
       { title: '4. Produktion & Versand', desc: 'Produktion, Qualitätskontrolle, Exportdokumente und Versand-Support für Ihren Markt.' },
@@ -1553,9 +1553,9 @@ export const homeTranslations = {
       'DS CARO provee a residencias, comunidades de vivienda asistida y distribuidores de incontinencia con limpieza sin enjuague, protección de barrera y kits completos de cuidado de la piel. OEM/ODM con MOQ flexible y soporte de marca privada.',
     heroCta1: 'Solicitar cotización mayorista',
     heroCta2: 'Ver líneas de productos',
-    heroTrust: ['Limpieza, protección de barrera, kits completos', 'Soporte OEM/ODM de marca privada', 'MOQ claros y cotizaciones por SKU', 'Soporte de muestras y suministro mayorista'],
+    heroTrust: ['Limpieza, protección de barrera, hidratación, kits completos', 'Soporte OEM/ODM de marca privada', 'MOQ claros y cotizaciones por SKU', 'Soporte de muestras y suministro mayorista'],
     features: [
-      { title: 'SKUs de lanzamiento', desc: '7 SKUs de lanzamiento en 3 líneas' },
+      { title: 'SKUs de lanzamiento', desc: '8 SKUs de lanzamiento en 4 líneas' },
       { title: 'Objetivo de respuesta', desc: 'Dentro de 1 día hábil' },
       { title: 'Revisión de documentos', desc: 'Documentos y etiquetas alineados por SKU y mercado' },
       { title: 'Vías de compra', desc: 'Contacto, RFQ y cuenta comercial' },
@@ -1563,10 +1563,10 @@ export const homeTranslations = {
     trustEyebrow: 'Lo que los compradores pueden verificar ahora',
     trustTitle: 'Hecho para compradores de cuidado por incontinencia',
     trustDesc:
-      'Revise los SKU de lanzamiento de limpieza, protección de barrera y kits completos — compare MOQ y rangos FOB antes de muestras o pedidos mayoristas.',
+      'Revise los SKU de lanzamiento de limpieza, protección de barrera, hidratación y kits completos — compare MOQ y rangos FOB antes de muestras o pedidos mayoristas.',
     trustStats: [
-      { value: '9', label: 'SKUs P1 de lanzamiento' },
-      { value: '3', label: 'Categorías centrales' },
+      { value: '8', label: 'SKUs P1 de lanzamiento' },
+      { value: '4', label: 'Categorías centrales' },
       { value: '3', label: 'Vías de consulta' },
       { value: '24h', label: 'Respuesta objetivo' },
     ],
@@ -1589,7 +1589,7 @@ export const homeTranslations = {
     procurementDesc:
       'DS CARO ayuda a los compradores del descubrimiento de productos a la cotización, confirmación de muestras y suministro recurrente sin idas y vueltas lentas.',
     procurementSteps: [
-      { title: '1. Seleccionar línea de productos', desc: 'Elija entre limpieza, protección de barrera y kits completos.' },
+      { title: '1. Seleccionar línea de productos', desc: 'Elija entre limpieza, protección de barrera, hidratación y kits completos.' },
       { title: '2. Confirmar especificaciones y MOQ', desc: 'Confirmamos mercado, cantidad, empaque, cumplimiento y ventana de entrega.' },
       { title: '3. Muestra y configuración OEM', desc: 'Solicite muestras, empaque de marca privada, colocación de logo y datos de producto.' },
       { title: '4. Producción y envío', desc: 'Producción, inspección de calidad, documentos de exportación y soporte de envío.' },
@@ -1639,9 +1639,9 @@ export const homeTranslations = {
       'DS CARO fournit aux maisons de retraite, résidences avec services et distributeurs d\'incontinence un nettoyage sans rinçage, une protection de barrière et des kits complets de soins de la peau. OEM/ODM avec MOQ flexible et support de marque privée.',
     heroCta1: 'Demander un devis en gros',
     heroCta2: 'Voir les lignes de produits',
-    heroTrust: ['Nettoyage, protection de barrière, kits complets', 'Support OEM/ODM marque privée', 'MOQ clairs et devis par SKU', 'Support échantillons et approvisionnement'],
+    heroTrust: ['Nettoyage, protection de barrière, hydratation, kits complets', 'Support OEM/ODM marque privée', 'MOQ clairs et devis par SKU', 'Support échantillons et approvisionnement'],
     features: [
-      { title: 'SKU de lancement', desc: '7 SKU de lancement sur 3 lignes' },
+      { title: 'SKU de lancement', desc: '8 SKU de lancement sur 4 lignes' },
       { title: 'Délai de réponse', desc: 'Sous 1 jour ouvré' },
       { title: 'Revue de documents', desc: 'Documents et étiquettes alignés par SKU et marché' },
       { title: 'Parcours acheteur', desc: 'Contact, RFQ et compte professionnel' },
@@ -1649,10 +1649,10 @@ export const homeTranslations = {
     trustEyebrow: 'Ce que les acheteurs peuvent vérifier maintenant',
     trustTitle: 'Conçu pour les acheteurs de soins par incontinence',
     trustDesc:
-      'Consultez les SKU de lancement de nettoyage, protection de barrière et kits complets — comparez MOQ et fourchettes FOB avant les échantillons ou les commandes en gros.',
+      'Consultez les SKU de lancement de nettoyage, protection de barrière, hydratation et kits complets — comparez MOQ et fourchettes FOB avant les échantillons ou les commandes en gros.',
     trustStats: [
-      { value: '9', label: 'SKU P1 de lancement' },
-      { value: '3', label: 'Catégories clés' },
+      { value: '8', label: 'SKU P1 de lancement' },
+      { value: '4', label: 'Catégories clés' },
       { value: '3', label: 'Parcours de demande' },
       { value: '24h', label: 'Réponse cible' },
     ],
@@ -1675,7 +1675,7 @@ export const homeTranslations = {
     procurementDesc:
       'DS CARO aide les acheteurs du découpage produit au devis, à la confirmation d\'échantillon et à l\'approvisionnement récurrent sans aller-retour lent.',
     procurementSteps: [
-      { title: '1. Choisir la gamme', desc: 'Choisissez parmi nettoyage, protection de barrière et kits complets.' },
+      { title: '1. Choisir la gamme', desc: 'Choisissez parmi nettoyage, protection de barrière, hydratation et kits complets.' },
       { title: '2. Confirmer specs et MOQ', desc: 'Nous confirmons marché, quantité, emballage, conformité et délai.' },
       { title: '3. Échantillon et configuration OEM', desc: 'Demandez échantillons, emballage marque privée, placement logo et données produit.' },
       { title: '4. Production et expédition', desc: 'Production, contrôle qualité, documents d\'export et support d\'expédition.' },
@@ -1724,9 +1724,9 @@ export const homeTranslations = {
       'A DS CARO fornece a lares, moradias assistidas e distribuidores de incontinência limpeza sem enxágue, proteção de barreira e kits completos de cuidados de pele. OEM/ODM com MOQ flexível e suporte de marca privada.',
     heroCta1: 'Solicitar cotação atacado',
     heroCta2: 'Ver linhas de produtos',
-    heroTrust: ['Limpeza, proteção de barreira, kits completos', 'Suporte OEM/ODM marca privada', 'MOQ claros e cotações por SKU', 'Suporte de amostras e fornecimento'],
+    heroTrust: ['Limpeza, proteção de barreira, hidratação, kits completos', 'Suporte OEM/ODM marca privada', 'MOQ claros e cotações por SKU', 'Suporte de amostras e fornecimento'],
     features: [
-      { title: 'SKUs de lançamento', desc: '7 SKUs de lançamento em 3 linhas' },
+      { title: 'SKUs de lançamento', desc: '8 SKUs de lançamento em 4 linhas' },
       { title: 'Alvo de resposta', desc: 'Dentro de 1 dia útil' },
       { title: 'Revisão de documentos', desc: 'Documentos e etiquetas alinhados por SKU e mercado' },
       { title: 'Caminhos de compra', desc: 'Contato, RFQ e conta comercial' },
@@ -1734,10 +1734,10 @@ export const homeTranslations = {
     trustEyebrow: 'O que os compradores podem verificar agora',
     trustTitle: 'Feito para compradores de cuidados por incontinência',
     trustDesc:
-      'Revise os SKUs de lançamento de limpeza, proteção de barrera e kits completos — compare MOQ e faixas FOB antes de amostras ou pedidos.',
+      'Revise os SKUs de lançamento de limpeza, proteção de barrera, hidratação e kits completos — compare MOQ e faixas FOB antes de amostras ou pedidos.',
     trustStats: [
-      { value: '9', label: 'SKUs P1 de lançamento' },
-      { value: '3', label: 'Categorias centrais' },
+      { value: '8', label: 'SKUs P1 de lançamento' },
+      { value: '4', label: 'Categorias centrais' },
       { value: '3', label: 'Caminhos de consulta' },
       { value: '24h', label: 'Resposta alvo' },
     ],
@@ -1760,7 +1760,7 @@ export const homeTranslations = {
     procurementDesc:
       'A DS CARO ajuda os compradores da descoberta de produtos à cotação, confirmação de amostra e fornecimento recorrente sem idas e voltas lentas.',
     procurementSteps: [
-      { title: '1. Selecionar linha de produtos', desc: 'Escolha entre limpeza, proteção de barrera e kits completos.' },
+      { title: '1. Selecionar linha de produtos', desc: 'Escolha entre limpeza, proteção de barrera, hidratação e kits completos.' },
       { title: '2. Confirmar especificações e MOQ', desc: 'Confirmamos mercado, quantidade, embalagem, conformidade e janela de entrega.' },
       { title: '3. Amostra e configuração OEM', desc: 'Solicite amostras, embalagem de marca privada, posicionamento de logo e dados de produto.' },
       { title: '4. Produção e envio', desc: 'Produção, inspeção de qualidade, documentos de exportação e suporte de envio.' },
@@ -1809,9 +1809,9 @@ export const homeTranslations = {
       'DS CARO zaopatruje domy opieki, mieszkania z opieką i dystrybutorów inkontynencji w oczyszczanie bez płukania, ochronę barierową i kompletne zestawy pielęgnacyjne. OEM/ODM z elastycznym MOQ i wsparciem marki prywatnej.',
     heroCta1: 'Poproś o ofertę hurtową',
     heroCta2: 'Zobacz linie produktów',
-    heroTrust: ['Oczyszczanie, ochrona barierowa, zestawy kompletne', 'Wsparcie OEM/ODM marki prywatnej', 'Jasne MOQ i oferty według SKU', 'Wsparcie próbek i dostaw'],
+    heroTrust: ['Oczyszczanie, ochrona barierowa, nawilżanie, zestawy kompletne', 'Wsparcie OEM/ODM marki prywatnej', 'Jasne MOQ i oferty według SKU', 'Wsparcie próbek i dostaw'],
     features: [
-      { title: 'SKU premierowe', desc: '7 SKU premierowych w 3 liniach' },
+      { title: 'SKU premierowe', desc: '8 SKU premierowych w 4 liniach' },
       { title: 'Czas odpowiedzi', desc: 'W ciągu 1 dnia roboczego' },
       { title: 'Przegląd dokumentów', desc: 'Dokumenty i etykiety dopasowane według SKU i rynku' },
       { title: 'Ścieżki zakupu', desc: 'Kontakt, RFQ i konto handlowe' },
@@ -1819,10 +1819,10 @@ export const homeTranslations = {
     trustEyebrow: 'Co kupujący mogą zweryfikować teraz',
     trustTitle: 'Stworzone dla kupujących pielęgnacji przy inkontynencji',
     trustDesc:
-      'Przejrzyj SKU premierowe oczyszczania, ochrony barierowej i zestawów kompletnych — porównaj MOQ i zakresy FOB przed próbkami lub zamówieniami.',
+      'Przejrzyj SKU premierowe oczyszczania, ochrony barierowej, nawilżania i zestawów kompletnych — porównaj MOQ i zakresy FOB przed próbkami lub zamówieniami.',
     trustStats: [
-      { value: '9', label: 'SKU P1 premierowe' },
-      { value: '3', label: 'Kategorie główne' },
+      { value: '8', label: 'SKU P1 premierowe' },
+      { value: '4', label: 'Kategorie główne' },
       { value: '3', label: 'Ścieżki zapytań' },
       { value: '24h', label: 'Czas odpowiedzi' },
     ],

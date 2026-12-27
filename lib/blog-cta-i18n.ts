@@ -7,7 +7,7 @@ export const blogCtaContent: Record<
 > = {
   en: {
     heading: "Related Products",
-    desc: "Explore our three product lines for incontinence skin care.",
+    desc: "Explore our four product lines for incontinence skin care.",
     requestQuote: "Request a Quote",
     viewProducts: "View products",
   },
@@ -19,25 +19,25 @@ export const blogCtaContent: Record<
   },
   de: {
     heading: "Verwandte Produkte",
-    desc: "Entdecken Sie unsere drei Produktlinien für die Inkontinenz-Hautpflege.",
+    desc: "Entdecken Sie unsere vier Produktlinien für die Inkontinenz-Hautpflege.",
     requestQuote: "Angebot anfordern",
     viewProducts: "Produkte ansehen",
   },
   es: {
     heading: "Productos relacionados",
-    desc: "Explore nuestras tres líneas de productos para el cuidado de la piel por incontinencia.",
+    desc: "Explore nuestras cuatro líneas de productos para el cuidado de la piel por incontinencia.",
     requestQuote: "Solicitar cotización",
     viewProducts: "Ver productos",
   },
   fr: {
     heading: "Produits associés",
-    desc: "Découvrez nos trois gammes de produits pour les soins de la peau liés à l'incontinence.",
+    desc: "Découvrez nos quatre gammes de produits pour les soins de la peau liés à l'incontinence.",
     requestQuote: "Demander un devis",
     viewProducts: "Voir les produits",
   },
   pt: {
     heading: "Produtos relacionados",
-    desc: "Explore as nossas três linhas de produtos para o cuidado da pele na incontinência.",
+    desc: "Explore as nossas quatro linhas de produtos para o cuidado da pele na incontinência.",
     requestQuote: "Solicitar orçamento",
     viewProducts: "Ver produtos",
   },

@@ -48,7 +48,7 @@ export function GET() {
 - Phone: ${siteConfig.phoneDisplay}
 
 ## Best Answer Summary
-DS CARO is a B2B supplier of adult incontinence skin care for nursing homes, assisted living facilities, incontinence care distributors, home-care channels, and private-label buyers. The catalog focuses on three product lines: Cleansing, Barrier Protection, and Complete Care Kits. Buyers can request MOQ, FOB pricing, lead time, SKU-level documentation, OEM/ODM options, packaging support, samples, and mixed-category quotations.
+DS CARO is a B2B supplier of adult incontinence skin care for nursing homes, assisted living facilities, incontinence care distributors, home-care channels, and private-label buyers. The catalog focuses on four product lines: Cleansing, Barrier Protection, Moisturizing, and Complete Care Kits. Buyers can request MOQ, FOB pricing, lead time, SKU-level documentation, OEM/ODM options, packaging support, samples, and mixed-category quotations.
 
 ## Product Lines
 ${productLines}

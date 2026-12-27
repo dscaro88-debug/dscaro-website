@@ -24,7 +24,7 @@ export const procurementPages: Record<string, Partial<Record<Locale, Procurement
       description:
         "DS CARO is built for B2B Adult Incontinence Skin Care: product selection, MOQ clarity, OEM packaging, and SKU-level documentation support for nursing homes, distributors, assisted living buyers, and online sellers.",
       reassurance: [
-        "Focused product scope: Cleansing, Barrier Protection, and Complete Care Kits.",
+        "Focused product scope: Cleansing, Barrier Protection, Moisturizing, and Complete Care Kits.",
         "B2B-first RFQ flow with MOQ, bulk pricing tiers, lead time, and packaging options.",
         "OEM/private label support for distributors and care-supply brands.",
         "SKU-level document status review before buyers commit to large orders.",
@@ -750,12 +750,12 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
   en: {
     eyebrow: "Solution-Focused Supply",
     heroTitle: "Adult Incontinence Skin Care Solutions",
-    heroDesc: "We help nursing homes, assisted living communities, and home-care channels build practical supply programs across cleansing, barrier protection, and complete care kits.",
+    heroDesc: "We help nursing homes, assisted living communities, and home-care channels build practical supply programs across cleansing, barrier protection, moisturizing lotions, and complete care kits.",
     ctaQuote: "Request Quote",
     facilityTypes: [
       { title: "Nursing Homes", desc: "High-volume daily incontinence care: no-rinse cleansing foam, barrier cream, and skin protectant spray for resident rooms and care routines.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Assisted Living", desc: "Dignified, gentle skin care that supports resident independence and everyday caregiver workflows in assisted living communities.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Home Care", desc: "Complete routine in one box for home-care channels and family caregivers — trial kits and portable protectant spray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Assisted Living", desc: "Dignified, gentle skin care that supports resident independence and everyday caregiver workflows in assisted living communities.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Home Care", desc: "Complete routine in one box for home-care channels and family caregivers — trial kits and portable protectant spray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "View Supplies",
     threeLinesTitle: "Three Focused Product Lines",
@@ -774,8 +774,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "見積を依頼",
     facilityTypes: [
       { title: "特養", desc: "入居者の部屋とケアの日常向けの高頻度失禁ケア：無洗浄クレンジングフォーム、バリアクリーム、皮膚保護スプレー。", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "介護付き住宅", desc: "ご入居者の自立と日常のケアワークフローを支える、品位と優しさを備えたスキンケア。", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "在宅ケア", desc: "在宅チャネルと家族の介護者向け、1箱で完結するルーティン — 試用キットと携帯用保護スプレー。", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "介護付き住宅", desc: "ご入居者の自立と日常のケアワークフローを支える、品位と優しさを備えたスキンケア。", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "在宅ケア", desc: "在宅チャネルと家族の介護者向け、1箱で完結するルーティン — 試用キットと携帯用保護スプレー。", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "用品を見る",
     threeLinesTitle: "3つの注力製品ライン",
@@ -794,8 +794,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "Angebot anfordern",
     facilityTypes: [
       { title: "Pflegeheime", desc: "Hochvolumige tägliche Inkontinenzpflege: rückstandsfreies Reinigungsschaum, Barrierecreme und Hautschutzspray für Bewohnerzimmer und Pflegeabläufe.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Betreutes Wohnen", desc: "Würdevolle, sanfte Hautpflege, die die Selbstständigkeit der Bewohner und den Pflegealltag in betreuten Wohnangeboten unterstützt.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Ambulante Pflege", desc: "Komplette Routine in einer Box für ambulante Pflege und Angehörige — Probier-Sets und tragbares Schutzspray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Betreutes Wohnen", desc: "Würdevolle, sanfte Hautpflege, die die Selbstständigkeit der Bewohner und den Pflegealltag in betreuten Wohnangeboten unterstützt.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Ambulante Pflege", desc: "Komplette Routine in einer Box für ambulante Pflege und Angehörige — Probier-Sets und tragbares Schutzspray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "Sortiment ansehen",
     threeLinesTitle: "Drei fokussierte Produktlinien",
@@ -814,8 +814,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "Solicitar cotización",
     facilityTypes: [
       { title: "Residencias", desc: "Cuidado diario de alto volumen por incontinencia: espuma limpiadora sin aclarado, crema barrera y spray protector para habitaciones y rutinas.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Vida asistida", desc: "Cuidado de la piel digno y suave que apoya la independencia del residente y el trabajo diario del cuidador.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Atención en el hogar", desc: "Rutina completa en una caja para canales en el hogar y cuidadores familiares — kits de prueba y spray portátil.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Vida asistida", desc: "Cuidado de la piel digno y suave que apoya la independencia del residente y el trabajo diario del cuidador.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Atención en el hogar", desc: "Rutina completa en una caja para canales en el hogar y cuidadores familiares — kits de prueba y spray portátil.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "Ver suministros",
     threeLinesTitle: "Tres líneas de producto enfocadas",
@@ -834,8 +834,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "Demander un devis",
     facilityTypes: [
       { title: "Maisons de retraite", desc: "Soin quotidien à fort volume pour incontinence : mousse nettoyante sans rinçage, crème barrière et spray protecteur pour les chambres et routines.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Résidences services", desc: "Soin de la peau digne et doux qui soutient l'autonomie des résidents et le travail quotidien des soignants.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Soins à domicile", desc: "Routine complète en une boîte pour les canaux à domicile et les aidants — kits d'essai et spray portable.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Résidences services", desc: "Soin de la peau digne et doux qui soutient l'autonomie des résidents et le travail quotidien des soignants.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Soins à domicile", desc: "Routine complète en une boîte pour les canaux à domicile et les aidants — kits d'essai et spray portable.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "Voir les fournitures",
     threeLinesTitle: "Trois gammes de produits ciblées",
@@ -854,8 +854,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "Solicitar cotação",
     facilityTypes: [
       { title: "Lares", desc: "Cuidado diário de alto volume para incontinência: espuma de limpeza sem enxágue, creme barreira e spray protetor para quartos e rotinas.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Vida assistida", desc: "Cuidado de pele digno e suave que apoia a independência do residente e o trabalho diário do cuidador.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Cuidado domiciliar", desc: "Rotina completa em uma caixa para canais domiciliares e cuidadores familiares — kits de teste e spray portátil.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Vida assistida", desc: "Cuidado de pele digno e suave que apoia a independência do residente e o trabalho diário do cuidador.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Cuidado domiciliar", desc: "Rotina completa em uma caixa para canais domiciliares e cuidadores familiares — kits de teste e spray portátil.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "Ver insumos",
     threeLinesTitle: "Três linhas de produto focadas",
@@ -874,8 +874,8 @@ export const solutionsContent: Record<Locale, SolutionsContent> = {
     ctaQuote: "Poproś o ofertę",
     facilityTypes: [
       { title: "Domy opieki", desc: "Wysokowolumenowa codzienna pielęgnacja przy nietrzymaniu: pianka oczyszczająca bez spłukiwania, krem barierowy i spray ochronny do pokoi i rutyn.", products: ["No-Rinse Cleansing Foam (500ml)", "Adult Barrier Cream (100g)", "No-Sting Skin Protectant Spray (100ml)"] },
-      { title: "Wspomagane życie", desc: "Dostojna, delikatna pielęgnacja skóry wspierająca niezależność mieszkańca i codzienny przepływ pracy opiekuna.", products: ["No-Rinse Cleansing Foam (200ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
-      { title: "Opieka domowa", desc: "Kompletna rutyna w jednym pudełku dla kanałów domowych i opiekunów rodzinnych — zestawy próbne i przenośny spray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (200ml)"] },
+      { title: "Wspomagane życie", desc: "Dostojna, delikatna pielęgnacja skóry wspierająca niezależność mieszkańca i codzienny przepływ pracy opiekuna.", products: ["No-Rinse Cleansing Foam (240ml)", "Adult Barrier Cream — Intensive Repair", "No-Sting Skin Protectant Spray (30ml)"] },
+      { title: "Opieka domowa", desc: "Kompletna rutyna w jednym pudełku dla kanałów domowych i opiekunów rodzinnych — zestawy próbne i przenośny spray.", products: ["Incontinence Skin Care Kit", "No-Sting Skin Protectant Spray (30ml)", "No-Rinse Cleansing Foam (240ml)"] },
     ],
     viewSupplies: "Zobacz artykuły",
     threeLinesTitle: "Trzy ukierunkowane linie produktów",
@@ -1945,7 +1945,7 @@ export const aboutContent: Record<Locale, AboutContent> = {
     heroTitle1: "Caring for Life,",
     heroTitle2: "Every Step of the Way",
     heroDesc:
-      "DS CARO is a specialized B2B supplier of adult incontinence skin care, serving nursing homes, assisted living facilities, incontinence care distributors, and home-care channels worldwide. We supply cleansing, barrier protection, and complete care kits, with private-label and OEM/ODM support.",
+      "DS CARO is a specialized B2B supplier of adult incontinence skin care, serving nursing homes, assisted living facilities, incontinence care distributors, and home-care channels worldwide. We supply cleansing, barrier protection, moisturizing lotions, and complete care kits, with private-label and OEM/ODM support.",
     exploreProducts: "Explore Products",
     becomePartner: "Become a Partner",
     statSkus: "Launch-Ready SKUs",
@@ -1956,7 +1956,7 @@ export const aboutContent: Record<Locale, AboutContent> = {
     brandTitle1: "From Jinhua to the World —",
     brandTitle2: "Built on Trust & Quality",
     brandP1:
-      "DS CARO is being positioned as a focused B2B supplier brand for adult incontinence skin care: cleansing, barrier protection, and complete care kits.",
+      "DS CARO is being positioned as a focused B2B supplier brand for adult incontinence skin care: cleansing, barrier protection, moisturizing lotions, and complete care kits.",
     brandP2:
       "The practical value for buyers is not broad marketing language. It is whether a supplier can present a usable SKU range, explain MOQ and OEM scope clearly, and confirm what documents are or are not available for the exact model. These capabilities are built on 21 years of foreign-trade experience, a buyer base spanning 50+ countries, and client partnerships that have lasted more than a decade.",
     brandP3:

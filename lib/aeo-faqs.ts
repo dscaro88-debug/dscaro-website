@@ -66,12 +66,12 @@ export const whyDscaroFaqs: AeoFaq[] = [
   {
     question: "What makes DS CARO different from a general senior-care supplier?",
     answer:
-      "DS CARO stays inside one category: adult incontinence skin care. Instead of a broad elderly-care catalogue, the range is built around three lines — Cleansing, Barrier Protection and Complete Care Kits — so facility procurement teams and distributors can compare, specify and reorder quickly.",
+      "DS CARO stays inside one category: adult incontinence skin care. Instead of a broad elderly-care catalogue, the range is built around four lines — Cleansing, Barrier Protection, Moisturizing and Complete Care Kits — so facility procurement teams and distributors can compare, specify and reorder quickly.",
   },
   {
     question: "Which product lines does DS CARO focus on?",
     answer:
-      "Three lines: no-rinse cleansing foams, barrier protection (zinc oxide and dimethicone creams plus a no-sting film-forming protectant spray), and the Incontinence Skin Care Kit that bundles cleansing, barrier and protectant into one routine. All are adult-specific and built for facility and distributor channels.",
+      "Four lines: no-rinse cleansing foams, barrier protection (zinc oxide and dimethicone creams plus a no-sting film-forming protectant spray), daily moisturizing lotion, and the Incontinence Skin Care Kit that bundles cleansing, barrier and protectant into one routine. All are adult-specific and built for facility and distributor channels.",
   },
   ...globalFaqs.slice(0, 6),
 ]
@@ -183,7 +183,7 @@ export const blogFaqs: Record<string, AeoFaq[]> = {
     {
       question: "What pack sizes are available for no-rinse cleansing foam?",
       answer:
-        "DS CARO supplies DS-CLN-200 (200 ml) for daily use and DS-CLN-500 (500 ml institutional) for facility volume. Facilities typically standardise the 500 ml format for ward use and keep the 200 ml size for home-care or trial distribution.",
+        "DS CARO supplies DS-CLN-200 (240 ml) for daily use and DS-CLN-500 (500 ml institutional) for facility volume. Facilities typically standardise the 500 ml format for ward use and keep the 240 ml size for home-care or trial distribution.",
     },
   ],
   "oem-private-label-files-for-care-products": [

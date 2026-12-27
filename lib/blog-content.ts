@@ -6,7 +6,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO is a B2B supplier focused on adult incontinence skin care for nursing homes, assisted living communities, distributors, and care-product channels. Instead of a broad and unfocused senior-care catalog, the launch range is built around three product lines that buyers can understand and order quickly.</p>
 <h3>The Three Product Lines</h3>
 <ul>
-<li><strong>Cleansing (No-Rinse Foam):</strong> pH-balanced, fragrance-free, alcohol-free cleansing foams that clean and moisturize in one step — DS-CLN-200 (200 ml) for daily use and DS-CLN-500 (500 ml institutional) for facility volume. They reduce friction on fragile, aged skin and save caregiver time.</li>
+<li><strong>Cleansing (No-Rinse Foam):</strong> pH-balanced, fragrance-free, alcohol-free cleansing foams that clean and moisturize in one step — DS-CLN-200 (240 ml) for daily use and DS-CLN-500 (500 ml institutional) for facility volume. They reduce friction on fragile, aged skin and save caregiver time.</li>
 <li><strong>Barrier Protection:</strong> zinc oxide / dimethicone barrier creams and a no-sting film-forming skin protectant spray that shield skin from urine, faeces, moisture, and friction. Daily cream DS-CRM-100 (100 g) and intensive-repair DS-CRM-101 (100 g), plus the no-sting spray DS-SPR-030 (30 ml trial) and DS-SPR-100 (100 ml). All are adult-specific, CHG-compatible where applicable, and free from unnecessary fragrance.</li>
 <li><strong>Complete Care Kits:</strong> the Incontinence Skin Care Kit DS-KIT-001 bundles cleansing foam, barrier cream, and protectant spray into one cleanse–protect–moisturize routine — ideal for facility trials, distributor sampling, and home-care buyers who want a complete solution.</li>
 </ul>
@@ -22,7 +22,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO は、老人ホーム、介護付き住宅、ディストリビューター、ケア用品チャネル向けの成人失禁スキンケアに特化した B2B サプライヤーです。広範で焦点の定まらない高齢者ケアカタログではなく、購買担当者がすぐに理解して発注できる3つの製品ラインを中心にローンチラインアップを構成しています。</p>
 <h3>3つの製品ライン</h3>
 <ul>
-<li><strong>クレンジング（すすぎ不要フォーム）:</strong> pH-balanced、無香料、アルコールフリーのクレンジングフォーム。DS-CLN-200 (200 ml) は日常使用向け、DS-CLN-500 (500 ml 施設向け) は施設の大量使用向けで、洗浄と保湿を1ステップで行います。脆弱な高齢者の皮膚への摩擦を軽減し、介護者の時間を節約します。</li>
+<li><strong>クレンジング（すすぎ不要フォーム）:</strong> pH-balanced、無香料、アルコールフリーのクレンジングフォーム。DS-CLN-200 (240 ml) は日常使用向け、DS-CLN-500 (500 ml 施設向け) は施設の大量使用向けで、洗浄と保湿を1ステップで行います。脆弱な高齢者の皮膚への摩擦を軽減し、介護者の時間を節約します。</li>
 <li><strong>バリア保護:</strong> 酸化亜鉛／ジメチコンバリアクリームと、刺激のない皮膜形成型スキン保護スプレーにより、尿、糞便、水分、摩擦から皮膚を守ります。日常用クリーム DS-CRM-100 (100 g) と集中修復 DS-CRM-101 (100 g)、および刺激のないスプレー DS-SPR-030 (30 ml トライアル) と DS-SPR-100 (100 ml)。いずれも成人向け仕様で、該当する場合は CHG 互換性があり、不要な香料を含みません。</li>
 <li><strong>コンプリートケアキット:</strong> 失禁スキンケアキット DS-KIT-001 は、クレンジングフォーム、バリアクリーム、保護スプレーを1つの洗浄–保護–保湿ルーティンにまとめ、施設のトライアル、ディストリビューターのサンプリング、完全な解決策を求める在宅ケア購買者に最適です。</li>
 </ul>
@@ -38,7 +38,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO ist ein B2B-Lieferant, der sich auf die Hautpflege für erwachsene Inkontinenz für Pflegeheime, betreute Wohngemeinschaften, Distributoren und Pflegeprodukt-Kanäle konzentriert. Anstelle eines umfangreichen und unstrukturierten Senioren-Pflegekatalogs ist das Einführungssortiment rund um drei Produktlinien aufgebaut, die Einkäufer schnell verstehen und bestellen können.</p>
 <h3>Die drei Produktlinien</h3>
 <ul>
-<li><strong>Reinigung (Schaum ohne Spülen):</strong> pH-balanced, duftstofffrei, alkoholfrei Reinigungsschäume, die in einem Schritt reinigen und pflegen — DS-CLN-200 (200 ml) für den täglichen Gebrauch und DS-CLN-500 (500 ml für Institutionen) für das Volumen in Einrichtungen. Sie verringern die Reibung auf fragiler, gealterter Haut und sparen Pflegekräften Zeit.</li>
+<li><strong>Reinigung (Schaum ohne Spülen):</strong> pH-balanced, duftstofffrei, alkoholfrei Reinigungsschäume, die in einem Schritt reinigen und pflegen — DS-CLN-200 (240 ml) für den täglichen Gebrauch und DS-CLN-500 (500 ml für Institutionen) für das Volumen in Einrichtungen. Sie verringern die Reibung auf fragiler, gealterter Haut und sparen Pflegekräften Zeit.</li>
 <li><strong>Barriereschutz:</strong> Zinkoxid- / Dimethicon-Barrierekreme und ein hautschonender, filmbildender Hautschutzspray, der die Haut vor Urin, Stuhl, Feuchtigkeit und Reibung schützt. Tagescreme DS-CRM-100 (100 g) und intensiv-pflegende DS-CRM-101 (100 g) sowie der hautschonende Spray DS-SPR-030 (30 ml Probierpackung) und DS-SPR-100 (100 ml). Alle sind speziell für Erwachsene, wo anwendbar CHG-kompatibel und frei von unnötigen Duftstoffen.</li>
 <li><strong>Komplett-Pflegesets:</strong> Das Inkontinenz-Hautpflege-Set DS-KIT-001 bündelt Reinigungsschaum, Barrierekrem und Schutzspray zu einer Reinigen–Schützen–Pflegen-Routine — ideal für Einrichtungs-Tests, Distributor-Muster und Heimpflege-Käufer, die eine komplette Lösung wünschen.</li>
 </ul>
@@ -54,7 +54,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO es un proveedor B2B enfocado en el cuidado de piel para incontinencia adulta dirigido a residencias de ancianos, comunidades de vida asistida, distribuidores y canales de productos de cuidado. En lugar de un catálogo amplio y poco enfocado de cuidado de personas mayores, la gama de lanzamiento se construye en torno a tres líneas de productos que los compradores pueden entender y pedir rápidamente.</p>
 <h3>Las tres líneas de productos</h3>
 <ul>
-<li><strong>Limpieza (espuma sin enjuague):</strong> espumas de limpieza pH-balanced, sin fragancia, sin alcohol que limpian e hidratan en un solo paso — DS-CLN-200 (200 ml) para uso diario y DS-CLN-500 (500 ml institucional) para volumen en instalaciones. Reducen la fricción en la piel frágil y envejecida y ahorran tiempo a los cuidadores.</li>
+<li><strong>Limpieza (espuma sin enjuague):</strong> espumas de limpieza pH-balanced, sin fragancia, sin alcohol que limpian e hidratan en un solo paso — DS-CLN-200 (240 ml) para uso diario y DS-CLN-500 (500 ml institucional) para volumen en instalaciones. Reducen la fricción en la piel frágil y envejecida y ahorran tiempo a los cuidadores.</li>
 <li><strong>Protección de barrera:</strong> cremas barrera de óxido de zinc / dimeticona y un spray protector de piel formador de película y sin irritación que protege la piel de orina, heces, humedad y fricción. Crema diaria DS-CRM-100 (100 g) y de reparación intensiva DS-CRM-101 (100 g), más el spray sin irritación DS-SPR-030 (30 ml de prueba) y DS-SPR-100 (100 ml). Todas son específicas para adultos, CHG-compatibles donde aplique, y libres de fragancia innecesaria.</li>
 <li><strong>Kits de cuidado completo:</strong> el Kit de cuidado de piel para incontinencia DS-KIT-001 agrupa espuma de limpieza, crema barrera y spray protector en una rutina de limpiar–proteger–hidratar — ideal para pruebas en instalaciones, muestreo de distribuidores y compradores de cuidado en el hogar que quieren una solución completa.</li>
 </ul>
@@ -70,7 +70,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO est un fournisseur B2B spécialisé dans les soins cutanés pour incontinence adulte destinés aux maisons de retraite, aux résidences avec assistance, aux distributeurs et aux canaux de produits de soin. Plutôt qu'un catalogue de soins aux personnes âgées vaste et sans focus, la gamme de lancement est construite autour de trois lignes de produits que les acheteurs comprennent et commandent rapidement.</p>
 <h3>Les trois lignes de produits</h3>
 <ul>
-<li><strong>Nettoyage (mousse sans rinçage):</strong> mousses nettoyantes pH-balanced, sans parfum, sans alcool qui nettoient et hydratent en une seule étape — DS-CLN-200 (200 ml) pour un usage quotidien et DS-CLN-500 (500 ml institutionnel) pour les volumes en établissement. Elles réduisent la friction sur la peau fragilisée et vieillie et font gagner du temps aux soignants.</li>
+<li><strong>Nettoyage (mousse sans rinçage):</strong> mousses nettoyantes pH-balanced, sans parfum, sans alcool qui nettoient et hydratent en une seule étape — DS-CLN-200 (240 ml) pour un usage quotidien et DS-CLN-500 (500 ml institutionnel) pour les volumes en établissement. Elles réduisent la friction sur la peau fragilisée et vieillie et font gagner du temps aux soignants.</li>
 <li><strong>Protection de barrière:</strong> crèmes barrière au oxyde de zinc / diméthicone et un spray protecteur cutané formant un film et sans irritation, qui protège la peau contre l'urine, les fèces, l'humidité et la friction. Crème quotidienne DS-CRM-100 (100 g) et réparation intensive DS-CRM-101 (100 g), ainsi que le spray sans irritation DS-SPR-030 (30 ml essai) et DS-SPR-100 (100 ml). Tous sont spécifiques aux adultes, compatibles CHG le cas échéant, et sans parfum inutile.</li>
 <li><strong>Kits de soin complets:</strong> le Kit de soin cutané pour incontinence DS-KIT-001 regroupe mousse nettoyante, crème barrière et spray protecteur en une routine nettoyer–protéger–hydrater — idéal pour les essais en établissement, l'échantillonnage distributeur et les acheteurs en soins à domicile souhaitant une solution complète.</li>
 </ul>
@@ -86,7 +86,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO é um fornecedor B2B focado em cuidados de pele para incontinência adulta destinados a lares de idosos, comunidades de vida assistida, distribuidores e canais de produtos de cuidado. Em vez de um catálogo amplo e sem foco de cuidados a idosos, a gama de lançamento é construída em torno de três linhas de produtos que os compradores entendem e pedem rapidamente.</p>
 <h3>As três linhas de produtos</h3>
 <ul>
-<li><strong>Limpeza (espuma sem enxágue):</strong> espumas de limpeza pH-balanced, sem fragrância, sem álcool que limpam e hidratam em uma etapa — DS-CLN-200 (200 ml) para uso diário e DS-CLN-500 (500 ml institucional) para volume em instalações. Reduzem o atrito na pele frágil e envelhecida e poupam tempo aos cuidadores.</li>
+<li><strong>Limpeza (espuma sem enxágue):</strong> espumas de limpeza pH-balanced, sem fragrância, sem álcool que limpam e hidratam em uma etapa — DS-CLN-200 (240 ml) para uso diário e DS-CLN-500 (500 ml institucional) para volume em instalações. Reduzem o atrito na pele frágil e envelhecida e poupam tempo aos cuidadores.</li>
 <li><strong>Proteção de barreira:</strong> cremes barreira de óxido de zinco / dimeticona e um spray protetor de pele formador de filme e sem irritação que protege a pele de urina, fezes, umidade e atrito. Creme diária DS-CRM-100 (100 g) e de reparação intensiva DS-CRM-101 (100 g), além do spray sem irritação DS-SPR-030 (30 ml teste) e DS-SPR-100 (100 ml). Todos são específicos para adultos, compatíveis com CHG quando aplicável, e livres de fragrância desnecessária.</li>
 <li><strong>Kits de cuidado completo:</strong> o Kit de cuidado de pele para incontinência DS-KIT-001 reúne espuma de limpeza, creme barreira e spray protetor em uma rotina de limpar–proteger–hidratar — ideal para testes em instalações, amostragem de distribuidores e compradores de cuidado domiciliar que querem uma solução completa.</li>
 </ul>
@@ -102,7 +102,7 @@ export const blogContent: Record<string, Record<Locale, string>> = {
 <p>DS CARO to dostawca B2B specjalizujący się w pielęgnacji skóry przy nietrzymaniu u dorosłych, dla domów opieki, wspólnot mieszkaniowych z opieką, dystrybutorów i kanałów produktów opiekuńczych. Zamiast szerokiego i nieukierunkowanego katalogu opieki senioralnej, oferta wprowadzająca opiera się na trzech liniach produktów, które nabywcy szybko zrozumieją i zamówią.</p>
 <h3>Trzy linie produktów</h3>
 <ul>
-<li><strong>Oczyszczanie (piana bez spłukiwania):</strong> pianki oczyszczające pH-balanced, bezzapachowe, bezalkoholowe, które czyszczą i nawilżają w jednym kroku — DS-CLN-200 (200 ml) do codziennego użytku i DS-CLN-500 (500 ml instytucjonalne) do wolumenów w placówkach. Zmniejszają tarcie na delikatnej, starzejącej się skórze i oszczędzają czas opiekunów.</li>
+<li><strong>Oczyszczanie (piana bez spłukiwania):</strong> pianki oczyszczające pH-balanced, bezzapachowe, bezalkoholowe, które czyszczą i nawilżają w jednym kroku — DS-CLN-200 (240 ml) do codziennego użytku i DS-CLN-500 (500 ml instytucjonalne) do wolumenów w placówkach. Zmniejszają tarcie na delikatnej, starzejącej się skórze i oszczędzają czas opiekunów.</li>
 <li><strong>Ochrona barierowa:</strong> kremy barierowe z tlenkiem cynku / dimetykonem oraz niepodrażniający spray ochronny tworzący powłokę filmową, który chroni skórę przed moczem, kałem, wilgocią i tarciem. Krem codzienny DS-CRM-100 (100 g) i regenerujący intensywnie DS-CRM-101 (100 g), a także spray niepodrażniający DS-SPR-030 (30 ml próbka) i DS-SPR-100 (100 ml). Wszystkie są przeznaczone dla dorosłych, zgodne z CHG tam, gdzie to właściwe, i wolne od zbędnych zapachów.</li>
 <li><strong>Kompletne zestawy pielęgnacyjne:</strong> Zestaw do pielęgnacji skóry przy nietrzymaniu DS-KIT-001 łączy piankę oczyszczającą, krem barierowy i spray ochronny w jedną rutynę oczyszczaj–chron–nawilżaj — idealną do testów w placówkach, próbek dla dystrybutorów i nabywców opieki domowej szukających kompletnego rozwiązania.</li>
 </ul>
@@ -282,11 +282,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     en: `<h2>No-Rinse Cleansing Foam: Best Practices for Daily Incontinence Care</h2>
 <p>No-rinse cleansing foam is one of the highest-repeat items in incontinence routines. The key buying decision is not only unit price — buyers should compare formula, size, pack count, MOQ, and FOB price tiers for facility planning.</p>
 <h3>Why No-Rinse Matters</h3>
-<p>DS-CLN-200 (200 ml) and DS-CLN-500 (500 ml institutional) use mild surfactants plus humectants (glycerin / panthenol). They are pH-balanced, fragrance-free, and alcohol-free, so they clean and moisturize in one step and reduce friction on fragile, aged skin. No-rinse means less water, less rubbing, and faster caregiver workflows.</p>
+<p>DS-CLN-200 (240 ml) and DS-CLN-500 (500 ml institutional) use mild surfactants plus humectants (glycerin / panthenol). They are pH-balanced, fragrance-free, and alcohol-free, so they clean and moisturize in one step and reduce friction on fragile, aged skin. No-rinse means less water, less rubbing, and faster caregiver workflows.</p>
 <h3>What Buyers Should Compare</h3>
 <ul>
 <li><strong>Formula:</strong> confirm pH-balanced, fragrance-free, alcohol-free, and humectant content for sensitive skin.</li>
-<li><strong>Size:</strong> 200 ml for daily / home use, 500 ml institutional for facility volume and lower unit cost.</li>
+<li><strong>Size:</strong> 240 ml for daily / home use, 500 ml institutional for facility volume and lower unit cost.</li>
 <li><strong>Pack count:</strong> confirm pieces per carton before comparing prices.</li>
 <li><strong>MOQ:</strong> DS CARO can prepare tiered quotations for launch discussion.</li>
 <li><strong>FOB price:</strong> show by size and quantity tier so buyers can add margin clearly.</li>
@@ -297,11 +297,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     ja: `<h2>すすぎ不要クレンジングフォーム：日常の失禁ケアのベストプラクティス</h2>
 <p>すすぎ不要クレンジングフォームは、失禁ルーティンで最も繰り返し使用されるアイテムの一つです。重要な購買判断は単価だけではありません — 購買担当者は、施設計画のために、処方、サイズ、入数、MOQ、FOB 価格ティアを比較すべきです。</p>
 <h3>すすぎ不要が重要な理由</h3>
-<p>DS-CLN-200 (200 ml) と DS-CLN-500 (500 ml 施設向け) は、マイルドな界面活性剤に加え保湿剤（グリセリン／パンテノール）を使用します。pH-balanced、無香料、アルコールフリーなので、1ステップで洗浄と保湿を行い、脆弱な高齢者の皮膚への摩擦を軽減します。すすぎ不要は、水の使用量削減、こすり減少、介護者のワークフロー高速化を意味します。</p>
+<p>DS-CLN-200 (240 ml) と DS-CLN-500 (500 ml 施設向け) は、マイルドな界面活性剤に加え保湿剤（グリセリン／パンテノール）を使用します。pH-balanced、無香料、アルコールフリーなので、1ステップで洗浄と保湿を行い、脆弱な高齢者の皮膚への摩擦を軽減します。すすぎ不要は、水の使用量削減、こすり減少、介護者のワークフロー高速化を意味します。</p>
 <h3>購買担当者が比較すべき点</h3>
 <ul>
 <li><strong>処方:</strong> 敏感肌向けに pH-balanced、無香料、アルコールフリー、保湿成分を確認する。</li>
-<li><strong>サイズ:</strong> 200 ml は日常／家庭用、500 ml 施設向けは施設の大量使用と低単価向け。</li>
+<li><strong>サイズ:</strong> 240 ml は日常／家庭用、500 ml 施設向けは施設の大量使用と低単価向け。</li>
 <li><strong>入数:</strong> 価格比較前に、カートンあたりの個数を確認する。</li>
 <li><strong>MOQ:</strong> DS CARO はローンチ検討向けに階層化された見積書を作成できます。</li>
 <li><strong>FOB 価格:</strong> サイズおよび数量ティア別に表示し、購買担当者が明確に利益を加算できるようにする。</li>
@@ -312,11 +312,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     de: `<h2>Schaum ohne Spülen: Best Practices für die tägliche Inkontinenz-Pflege</h2>
 <p>Reinigungsschaum ohne Spülen ist einer der am häufigsten wiederholt eingesetzten Artikel in Inkontinenz-Routinen. Die entscheidende Kaufentscheidung ist nicht nur der Stückpreis — Einkäufer sollten für die Einrichtungsplanung Formulierung, Größe, Packungsmenge, MOQ und FOB-Preisstufen vergleichen.</p>
 <h3>Warum kein Spülen wichtig ist</h3>
-<p>DS-CLN-200 (200 ml) und DS-CLN-500 (500 ml für Institutionen) verwenden milde Tenside plus Feuchthalte Mittel (Glycerin / Panthenol). Sie sind pH-balanced, duftstofffrei und alkoholfrei, reinigen und pflegen daher in einem Schritt und verringern die Reibung auf fragiler, gealterter Haut. Ohne Spülen bedeutet weniger Wasser, weniger Reiben und schnellere Pflegekräfte-Workflows.</p>
+<p>DS-CLN-200 (240 ml) und DS-CLN-500 (500 ml für Institutionen) verwenden milde Tenside plus Feuchthalte Mittel (Glycerin / Panthenol). Sie sind pH-balanced, duftstofffrei und alkoholfrei, reinigen und pflegen daher in einem Schritt und verringern die Reibung auf fragiler, gealterter Haut. Ohne Spülen bedeutet weniger Wasser, weniger Reiben und schnellere Pflegekräfte-Workflows.</p>
 <h3>Was Einkäufer vergleichen sollten</h3>
 <ul>
 <li><strong>Formulierung:</strong> pH-balanced, duftstofffrei, alkoholfrei und Feuchthaltegehalt für empfindliche Haut bestätigen.</li>
-<li><strong>Größe:</strong> 200 ml für täglichen / häuslichen Gebrauch, 500 ml für Institutionen für Volumen und niedrigere Stückkosten.</li>
+<li><strong>Größe:</strong> 240 ml für täglichen / häuslichen Gebrauch, 500 ml für Institutionen für Volumen und niedrigere Stückkosten.</li>
 <li><strong>Packungsmenge:</strong> Stückzahl pro Karton vor dem Preisvergleich bestätigen.</li>
 <li><strong>MOQ:</strong> DS CARO kann gestaffelte Angebote für Einführungsgespräche vorbereiten.</li>
 <li><strong>FOB-Preis:</strong> nach Größe und Mengenstufe anzeigen, damit Einkäufer Marge klar aufschlagen können.</li>
@@ -327,11 +327,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     es: `<h2>Espuma de limpieza sin enjuague: mejores prácticas para el cuidado diario de la incontinencia</h2>
 <p>La espuma de limpieza sin enjuague es uno de los artículos de mayor repetición en las rutinas de incontinencia. La decisión de compra clave no es solo el precio unitario — los compradores deben comparar fórmula, tamaño, cantidad por paquete, MOQ y niveles de precio FOB para la planificación de la instalación.</p>
 <h3>Por qué importa lo de sin enjuague</h3>
-<p>DS-CLN-200 (200 ml) y DS-CLN-500 (500 ml institucional) usan surfactantes suaves más humectantes (glicerina / pantenol). Son pH-balanced, sin fragancia y sin alcohol, por lo que limpian e hidratan en un solo paso y reducen la fricción en la piel frágil y envejecida. Sin enjuague significa menos agua, menos frotado y flujos de trabajo de cuidadores más rápidos.</p>
+<p>DS-CLN-200 (240 ml) y DS-CLN-500 (500 ml institucional) usan surfactantes suaves más humectantes (glicerina / pantenol). Son pH-balanced, sin fragancia y sin alcohol, por lo que limpian e hidratan en un solo paso y reducen la fricción en la piel frágil y envejecida. Sin enjuague significa menos agua, menos frotado y flujos de trabajo de cuidadores más rápidos.</p>
 <h3>Qué deben comparar los compradores</h3>
 <ul>
 <li><strong>Fórmula:</strong> confirmar pH-balanced, sin fragancia, sin alcohol y contenido humectante para piel sensible.</li>
-<li><strong>Tamaño:</strong> 200 ml para uso diario / hogar, 500 ml institucional para volumen en instalación y menor costo unitario.</li>
+<li><strong>Tamaño:</strong> 240 ml para uso diario / hogar, 500 ml institucional para volumen en instalación y menor costo unitario.</li>
 <li><strong>Cantidad por paquete:</strong> confirmar piezas por cartón antes de comparar precios.</li>
 <li><strong>MOQ:</strong> DS CARO puede preparar cotizaciones por niveles para la conversación de lanzamiento.</li>
 <li><strong>Precio FOB:</strong> mostrar por tamaño y nivel de cantidad para que los compradores añadan margen con claridad.</li>
@@ -342,11 +342,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     fr: `<h2>Mousse nettoyante sans rinçage : meilleures pratiques pour les soins quotidiens de l'incontinence</h2>
 <p>La mousse nettoyante sans rinçage est l'un des articles les plus répétés dans les routines d'incontinence. La décision d'achat clé n'est pas seulement le prix unitaire — les acheteurs doivent comparer formule, taille, nombre par pack, MOQ et niveaux de prix FOB pour la planification de l'établissement.</p>
 <h3>Pourquoi le sans rinçage compte</h3>
-<p>DS-CLN-200 (200 ml) et DS-CLN-500 (500 ml institutionnel) utilisent des tensioactifs doux plus des humectants (glycérine / panthénol). Ils sont pH-balanced, sans parfum et sans alcool, nettoient donc et hydratent en une seule étape et réduisent la friction sur la peau fragilisée et vieillie. Sans rinçage signifie moins d'eau, moins de frottement et des workflows de soignants plus rapides.</p>
+<p>DS-CLN-200 (240 ml) et DS-CLN-500 (500 ml institutionnel) utilisent des tensioactifs doux plus des humectants (glycérine / panthénol). Ils sont pH-balanced, sans parfum et sans alcool, nettoient donc et hydratent en une seule étape et réduisent la friction sur la peau fragilisée et vieillie. Sans rinçage signifie moins d'eau, moins de frottement et des workflows de soignants plus rapides.</p>
 <h3>Ce que les acheteurs doivent comparer</h3>
 <ul>
 <li><strong>Formule :</strong> confirmer pH-balanced, sans parfum, sans alcool et teneur en humectant pour peau sensible.</li>
-<li><strong>Taille :</strong> 200 ml pour usage quotidien / domicile, 500 ml institutionnel pour volume en établissement et coût unitaire plus bas.</li>
+<li><strong>Taille :</strong> 240 ml pour usage quotidien / domicile, 500 ml institutionnel pour volume en établissement et coût unitaire plus bas.</li>
 <li><strong>Nombre par pack :</strong> confirmer pièces par carton avant de comparer les prix.</li>
 <li><strong>MOQ :</strong> DS CARO peut préparer des devis par niveaux pour la discussion de lancement.</li>
 <li><strong>Prix FOB :</strong> afficher par taille et niveau de quantité pour que les acheteurs ajoutent la marge clairement.</li>
@@ -357,11 +357,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     pt: `<h2>Espuma de limpeza sem enxágue: melhores práticas para o cuidado diário da incontinência</h2>
 <p>A espuma de limpeza sem enxágue é um dos itens de maior repetição nas rotinas de incontinência. A decisão de compra chave não é apenas o preço unitário — os compradores devem comparar fórmula, tamanho, quantidade por pacote, MOQ e níveis de preço FOB para o planejamento da instalação.</p>
 <h3>Por que o sem enxágue importa</h3>
-<p>DS-CLN-200 (200 ml) e DS-CLN-500 (500 ml institucional) usam tensoativos suaves mais umectantes (glicerina / pantenol). São pH-balanced, sem fragrância e sem álcool, portanto limpam e hidratam em uma etapa e reduzem o atrito na pele frágil e envelhecida. Sem enxágue significa menos água, menos fricção e fluxos de trabalho de cuidadores mais rápidos.</p>
+<p>DS-CLN-200 (240 ml) e DS-CLN-500 (500 ml institucional) usam tensoativos suaves mais umectantes (glicerina / pantenol). São pH-balanced, sem fragrância e sem álcool, portanto limpam e hidratam em uma etapa e reduzem o atrito na pele frágil e envelhecida. Sem enxágue significa menos água, menos fricção e fluxos de trabalho de cuidadores mais rápidos.</p>
 <h3>O que os compradores devem comparar</h3>
 <ul>
 <li><strong>Fórmula:</strong> confirmar pH-balanced, sem fragrância, sem álcool e conteúdo umectante para pele sensível.</li>
-<li><strong>Tamanho:</strong> 200 ml para uso diário / domiciliar, 500 ml institucional para volume em instalação e menor custo unitário.</li>
+<li><strong>Tamanho:</strong> 240 ml para uso diário / domiciliar, 500 ml institucional para volume em instalação e menor custo unitário.</li>
 <li><strong>Quantidade por pacote:</strong> confirmar peças por cartonagem antes de comparar preços.</li>
 <li><strong>MOQ:</strong> DS CARO pode preparar cotações por níveis para a conversa de lançamento.</li>
 <li><strong>Preço FOB:</strong> mostrar por tamanho e nível de quantidade para que os compradores adicionem margem com clareza.</li>
@@ -372,11 +372,11 @@ export const blogContent: Record<string, Record<Locale, string>> = {
     pl: `<h2>Pianka oczyszczająca bez spłukiwania: najlepsze praktyki dla codziennej pielęgnacji przy nietrzymaniu</h2>
 <p>Pianka oczyszczająca bez spłukiwania to jeden z najczęściej powtarzanych artykułów w rutynach nietrzymania. Kluczowa decyzja zakupowa to nie tylko cena jednostkowa — nabywcy powinni porównać formułę, rozmiar, liczbę w opakowaniu, MOQ i poziomy cen FOB dla planowania placówki.</p>
 <h3>Dlaczego bez spłukiwania ma znaczenie</h3>
-<p>DS-CLN-200 (200 ml) i DS-CLN-500 (500 ml instytucjonalne) używają łagodnych surfaktantów plus humektantów (gliceryna / pantenol). Są pH-balanced, bezzapachowe i bezalkoholowe, więc czyszczą i nawilżają w jednym kroku i zmniejszają tarcie na delikatnej, starzejącej się skórze. Bez spłukiwania oznacza mniej wody, mniej tarcia i szybsze przepływy pracy opiekunów.</p>
+<p>DS-CLN-200 (240 ml) i DS-CLN-500 (500 ml instytucjonalne) używają łagodnych surfaktantów plus humektantów (gliceryna / pantenol). Są pH-balanced, bezzapachowe i bezalkoholowe, więc czyszczą i nawilżają w jednym kroku i zmniejszają tarcie na delikatnej, starzejącej się skórze. Bez spłukiwania oznacza mniej wody, mniej tarcia i szybsze przepływy pracy opiekunów.</p>
 <h3>Co nabywcy powinni porównać</h3>
 <ul>
 <li><strong>Formuła:</strong> potwierdzić pH-balanced, bezzapachowe, bezalkoholowe i zawartość humektantu dla skóry wrażliwej.</li>
-<li><strong>Rozmiar:</strong> 200 ml do użytku codziennego / domowego, 500 ml instytucjonalne do wolumenów w placówce i niższego kosztu jednostkowego.</li>
+<li><strong>Rozmiar:</strong> 240 ml do użytku codziennego / domowego, 500 ml instytucjonalne do wolumenów w placówce i niższego kosztu jednostkowego.</li>
 <li><strong>Liczba w opakowaniu:</strong> potwierdzić sztuk w kartonie przed porównaniem cen.</li>
 <li><strong>MOQ:</strong> DS CARO może przygotować wyceny w poziomach dla rozmowy o wprowadzeniu.</li>
 <li><strong>Cena FOB:</strong> pokazać według rozmiaru i poziomu ilości, by nabywcy wyraźnie dodali marżę.</li>
