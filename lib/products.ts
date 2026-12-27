@@ -80,7 +80,7 @@ const categoryDefinitions: Omit<ProductCategory, "productCount">[] = [
     description:
       "No-rinse cleansing foams and wipes for gentle daily incontinence care — pH-balanced, fragrance-free, no alcohol.",
     icon: "🧴",
-    image: buildProductVisualPath("no-rinse-cleansing-foam-200-cln-200"),
+    image: "/products/visuals/cleansing-foam.png",
   },
   {
     name: "Barrier Protection",
@@ -88,7 +88,7 @@ const categoryDefinitions: Omit<ProductCategory, "productCount">[] = [
     description:
       "Zinc oxide and dimethicone barrier creams plus a no-sting film-forming skin protectant spray for moisture, friction, and daily skin protection in incontinence care.",
     icon: "🛡️",
-    image: buildProductVisualPath("adult-barrier-cream-crm-100"),
+    image: "/products/visuals/barrier-trio.png",
   },
   {
     name: "Complete Care Kits",
@@ -96,7 +96,7 @@ const categoryDefinitions: Omit<ProductCategory, "productCount">[] = [
     description:
       "Cleanse–protect–moisturize bundles for nursing homes, assisted living, and home-care buyers — trial kits and institutional packs.",
     icon: "📦",
-    image: buildProductVisualPath("incontinence-skin-care-kit-kit-001"),
+    image: "/products/visuals/care-kit.png",
   },
   {
     name: "Moisturizing",
@@ -104,7 +104,7 @@ const categoryDefinitions: Omit<ProductCategory, "productCount">[] = [
     description:
       "Fragrance-free, alcohol-free daily moisturizing lotions for dry, fragile skin in incontinence care — the moisturize step of the routine.",
     icon: "💧",
-    image: buildProductVisualPath("moisturizing-lotion-lot-100"),
+    image: "/products/visuals/care-kit.png",
   },
 ]
 
@@ -164,7 +164,7 @@ const makeProduct = (seed: ProductSeed): Product => {
       "Market Position": marketPosition,
       "OEM/ODM": "Logo, color, packaging, insert, language label, barcode and marketplace content support available",
       "Image Source": seed.customImages && seed.customImages.length > 0
-        ? "Supplier-authorized product photography — real product images"
+        ? "DS CARO product visual — final pack artwork confirmed before bulk order"
         : "DS CARO AI-generated placeholder visual for website launch; replace with supplier-authorized or self-shot images before marketplace upload.",
       Payment: "T/T, L/C, PayPal for samples",
       ...specs,
@@ -191,6 +191,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 0.70", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 0.45", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/cleansing-foam.png"],
     slug: "no-rinse-cleansing-foam-200-cln-200",
     material: "Mild surfactants + humectants (glycerin / panthenol); fragrance-free, alcohol-free, pH-balanced",
     targetBuyers: "Nursing home procurement, assisted living supply chains, incontinence care distributors, home-care channels",
@@ -229,6 +230,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 1.30", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 0.90", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/cleansing-foam.png"],
     slug: "no-rinse-cleansing-foam-500-cln-500",
     material: "Mild surfactants + humectants; fragrance-free, alcohol-free, pH-balanced",
     targetBuyers: "Nursing homes, assisted living facilities, incontinence care distributors",
@@ -265,6 +267,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 0.60", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 0.35", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/barrier-trio.png"],
     slug: "adult-barrier-cream-crm-100",
     material: "Zinc oxide 10–20% (or dimethicone 5%) + petrolatum / panthenol",
     targetBuyers: "Nursing home procurement, assisted living supply chains, incontinence care distributors, pharmacy buyers",
@@ -303,6 +306,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 0.80", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 0.50", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/barrier-trio.png"],
     slug: "adult-barrier-cream-intensive-repair-crm-101",
     material: "High-concentration zinc oxide + panthenol (B5) / calendula / oat extract",
     targetBuyers: "Nursing homes, assisted living, home-care channels for high-dependency residents",
@@ -340,6 +344,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 1.50", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 1.10", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/barrier-trio.png"],
     slug: "no-sting-skin-protectant-spray-30-spr-030",
     material: "Acrylate terpolymer film-forming / silicone; alcohol-free",
     targetBuyers: "Nursing homes, assisted living, home-care channels, trial and sample buyers",
@@ -377,6 +382,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "5000+ pcs", unitPrice: "USD 2.50", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 2.00", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/barrier-trio.png"],
     slug: "no-sting-skin-protectant-spray-100-spr-100",
     material: "Acrylate terpolymer film-forming / silicone; alcohol-free",
     targetBuyers: "Nursing homes, assisted living facilities, incontinence care distributors",
@@ -415,6 +421,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "500+ kits", unitPrice: "Request Quote", markup: "Distributor volume" },
       { quantity: "2000+ kits", unitPrice: "Request Quote", markup: "Best pricing" },
     ],
+    customImages: ["/products/visuals/care-kit.png"],
     slug: "incontinence-skin-care-kit-kit-001",
     material: "Bundle of DS-CLN + DS-CRM + DS-SPR products",
     targetBuyers: "Nursing homes, assisted living, incontinence care distributors, home-care buyers",
@@ -454,6 +461,7 @@ const productSeeds: ProductSeed[] = [
       { quantity: "10000+ pcs", unitPrice: "USD 0.52", markup: "Volume discount" },
       { quantity: "20000+ pcs", unitPrice: "USD 0.47", markup: "Best price" },
     ],
+    customImages: ["/products/visuals/care-kit.png"],
     slug: "moisturizing-lotion-lot-100",
     material: "Panthenol (B5) + glycerin + oat / ceramide + vitamin E; fragrance-free, alcohol-free, pH-balanced",
     targetBuyers: "Nursing home procurement, assisted living supply chains, incontinence care distributors, home-care channels",
