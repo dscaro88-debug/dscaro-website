@@ -1,11 +1,6 @@
 {
-  "buildCommand": "npm run build",
+  "buildCommand": "node scripts/check-brand-isolation.mjs && npm run build",
   "installCommand": "npm install",
   "framework": "nextjs",
-  "outputDirectory": ".next",
-  "build": {
-    "env": {
-      "SHIELD_DEPLOY_TAG": "shield-v2-20261213"
-    }
-  }
+  "outputDirectory": ".next"
 }
